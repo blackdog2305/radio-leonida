@@ -1,0 +1,6159 @@
+{
+  "sourceGist": "https://gist.github.com/yxssxn/0b245b4e79b9432de4af72e7abecff92",
+  "updated": "2026-11-24",
+  "stationCount": 22,
+  "trackCount": 841,
+  "stations": [
+    {
+      "id": "symphony_fm",
+      "name": "Symphony FM",
+      "frequencyMhz": 88.1,
+      "frequency": "88.1 FM",
+      "genre": "Música Clássica",
+      "playlistUrl": "https://open.spotify.com/playlist/2sOxEYpDn4y9auYX5qjjWA",
+      "accentPrimary": "#D8DEE9",
+      "accentSecondary": "#B91C1C",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Mass in B Minor, BWV 232: Sanctus",
+          "artist": "Johann Sebastian Bach",
+          "spotifyUri": "spotify:track:67TNgRaj2L3aZ9OSIrUzUV",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Symphony No. 7 in A Major, Op. 92: II. Allegretto",
+          "artist": "Ludwig van Beethoven",
+          "spotifyUri": "spotify:track:79RYNk7I1YDy4RLPamenAn",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Symphony No. 3 in F Major, Op. 90: III. Poco allegretto (Goodbye Again)",
+          "artist": "Johannes Brahms",
+          "spotifyUri": "spotify:track:4LNxmgdqO77APF0ad2KiCA",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Nocturnes, L. 91: II. Fêtes",
+          "artist": "Claude Debussy",
+          "spotifyUri": "spotify:track:27uIRyjBbEaNVo91dCQipX",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Messiah, HWV 56: Pt. III: Aria. I know That my Redeemer liveth (Soprano)",
+          "artist": "George Frideric Handel",
+          "spotifyUri": "spotify:track:4kpI9Hl8VvUCHGxRFS1uuD",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Sinfonietta, JW VI/18: V. Allegro",
+          "artist": "Leoš Janáček",
+          "spotifyUri": "spotify:track:69gDFDKTa2uX25Rd2tUJVT",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Les préludes, S. 97",
+          "artist": "Franz Liszt",
+          "spotifyUri": "spotify:track:6ojoR1g2BE5R7Fz8fbIb0a",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Concerto for Orchestra I. Intrada Allegro maestoso",
+          "artist": "Witold Lutosławski",
+          "spotifyUri": "spotify:track:75lnIAMmgqZiS8kbK0wUf2",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Symphony No. 6 in A Minor \"Tragic\": I. Allegro energico, ma non troppo. Heftig, aber markig",
+          "artist": "Gustav Mahler",
+          "spotifyUri": "spotify:track:6pWTOhR8XOWXvCaTD3iBlp",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Sinfonia concertante for Violin and Viola in E-Flat Major, K. 364: II. Andante",
+          "artist": "Wolfgang Amadeus Mozart",
+          "spotifyUri": "spotify:track:3HiDGAKBRugvvY73MsNoJA",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Piano Concerto No. 2 in G Minor, Op. 16: IV. Finale (Allegro tempestoso)",
+          "artist": "Sergei Prokofiev",
+          "spotifyUri": "spotify:track:0VkDO860QdCtw2T6Gu4pdb",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "La valse, M. 72",
+          "artist": "Maurice Ravel",
+          "spotifyUri": "spotify:track:3Au2Ol7pkRFSxDEeUeMLue",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Erlkönig, Op. 1, D. 328",
+          "artist": "Franz Schubert",
+          "spotifyUri": "spotify:track:7Iqh5K3EpF9XsystVxQCtY",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Symphony No. 5 in D Minor, Op. 47: IV. Allegro non troppo",
+          "artist": "Dmitri Shostakovich",
+          "spotifyUri": "spotify:track:7pKt9qcQY7TasUFp2eACiJ",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Symphony No. 5 in E-Flat Major Op. 82: III. Allegro molto",
+          "artist": "Jean Sibelius",
+          "spotifyUri": "spotify:track:21qBbuUxMBW4rxhjqKU489",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Symphony No. 5 in E Minor, Op. 64, TH 29: IV. Andante maestoso - Allegro vivace",
+          "artist": "Pyotr Il'yich Tchaikovsky",
+          "spotifyUri": "spotify:track:1S4LhIU280RNweWo1lDcQS",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "leonida_jazz",
+      "name": "Leonida Jazz Radio",
+      "frequencyMhz": 88.7,
+      "frequency": "88.7 FM",
+      "genre": "Jazz-Funk e Fusion",
+      "playlistUrl": "https://open.spotify.com/playlist/0im7tm1s9EgWRqOeQvEEBW",
+      "accentPrimary": "#3B82F6",
+      "accentSecondary": "#F2B84B",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Águia não come mosca",
+          "artist": "Azymuth",
+          "spotifyUri": "spotify:track:1tvZSoGpCh7zklf0UNI7JL",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Blowin' Smoke",
+          "artist": "BADBADNOTGOOD, Randy Brecker",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Crosswind",
+          "artist": "Billy Cobham",
+          "spotifyUri": "spotify:track:1qpYlQk9qI5VOJn9SRrzei",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Night Crawler",
+          "artist": "Bob James",
+          "spotifyUri": "spotify:track:0mjtynXq4kFi38Xa7KmFAS",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Maputo",
+          "artist": "Bob James, David Sanborn",
+          "spotifyUri": "spotify:track:0QM8IOYgFzvWcBYn0oi0Cs",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Funky Sea, Funky Dew",
+          "artist": "The Brecker Brothers",
+          "spotifyUri": "spotify:track:1cLUuH1GVrgFJ7IrXvH8CZ",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Scrunch",
+          "artist": "The Brecker Brothers",
+          "spotifyUri": "spotify:track:3kLDciZ2cU17UbNPYwODE8",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Time Limit",
+          "artist": "Casiopea",
+          "spotifyUri": "spotify:track:0MaM0yE9EdQEJwDfs6EAZ9",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Friends and Strangers",
+          "artist": "Dave Grusin",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Modaji",
+          "artist": "Dave Grusin",
+          "spotifyUri": "spotify:track:6zHhmNqcs0XvAOXJAUHWOg",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Breaking Point",
+          "artist": "David Sanborn",
+          "spotifyUri": "spotify:track:7sF1rCRDlyLeyjqcPeg6OT",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "WHATUP",
+          "artist": "DOMi & JD BECK",
+          "spotifyUri": "spotify:track:4VOWwshTx9YrUpAGD9IzqA",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Valdez in the Country",
+          "artist": "Donny Hathaway",
+          "spotifyUri": "spotify:track:2kKS4AnpDin4eAoF5xkeKs",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Mr. Groove",
+          "artist": "Euge Groove",
+          "spotifyUri": "spotify:track:16hiBwYiCd0crSiBtCXsMN",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Silk",
+          "artist": "Fuse One",
+          "spotifyUri": "spotify:track:7fQue2Up5Mqt6AYZAEUHWe",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Mister Magic",
+          "artist": "Grover Washington Jr.",
+          "spotifyUri": "spotify:track:2fmXnPfzguSp3zKDibCBgv",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Rotation",
+          "artist": "Herb Alpert",
+          "spotifyUri": "spotify:track:7GIqNe7yFg06vUI0WyEzqZ",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Hotel Alphonso",
+          "artist": "Joe Armon-Jones",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Stro Kyat",
+          "artist": "Kaidi Tatham ft. Stro Elliot",
+          "spotifyUri": "spotify:track:4euKEGL91TAYI5d1zJoAiK",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Tojo",
+          "artist": "Kokoroko",
+          "spotifyUri": "spotify:track:5w3b1UFMnOqxeNSiJBLzqO",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "On My Way",
+          "artist": "The Kount, CARRTOONS",
+          "spotifyUri": "spotify:track:284dZP2uHiNlX2NitwREww",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Power",
+          "artist": "Marcus Miller",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Mystery",
+          "artist": "Miles Davis",
+          "spotifyUri": "spotify:track:6WfytwIOVy3rdh2j7qFoEh",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Rye Lane Shuffle",
+          "artist": "Moses Boyd",
+          "spotifyUri": "spotify:track:2LCxMkWQ8DGL4VJwZSgLAB",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "WHIP.wav",
+          "artist": "Moses Yoofee Trio",
+          "spotifyUri": "spotify:track:4yGpcIBYZ0KKVLwX789Xgb",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Betcha Don't Know",
+          "artist": "Najee",
+          "spotifyUri": "spotify:track:5gtNsD1eqLgfVKC9diMwgq",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Humpty Dumpty",
+          "artist": "Placebo",
+          "spotifyUri": "spotify:track:6Pay1MRTDwHol3hrnZ3vti",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Sorceress",
+          "artist": "Return to Forever",
+          "spotifyUri": "spotify:track:7DruhWStmQPtFG1w25Tuez",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Always There",
+          "artist": "Ronnie Laws",
+          "spotifyUri": "spotify:track:62JMqoB8NQxFxLj0h0cNh2",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "School Days",
+          "artist": "Stanley Clarke",
+          "spotifyUri": "spotify:track:0fuLT4IyhmLbbrKPqJqE80",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Wild Dog",
+          "artist": "Stanley Clarke, George Duke",
+          "spotifyUri": "spotify:track:0Qljs40KuiXwB0ZAZzqUXX",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Overtown Lights",
+          "artist": "Stanley Clarke, Yussef Dayes, Robert Glasper",
+          "spotifyUri": "spotify:track:2fGCjJeXtoeqEDML2RFhVf",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Fleer Ultra",
+          "artist": "Thundercat",
+          "spotifyUri": "spotify:track:3hxjzvH4fEgHHvPzZAG1ET",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Forever More",
+          "artist": "Tom Browne",
+          "spotifyUri": "spotify:track:46pED9ZIF0nS45FGb5xIyQ",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Sicily' Box",
+          "artist": "Venna, Yussef Dayes, Marco Bernardis, Rocco Palladino",
+          "spotifyUri": "spotify:track:7EdQ9Z80HAKiISr1MZABpZ",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Birdland",
+          "artist": "Weather Report",
+          "spotifyUri": "spotify:track:19vVghIuHm3IAfN4xpRF3q",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "worldwide_fm",
+      "name": "Worldwide FM",
+      "frequencyMhz": 89.5,
+      "frequency": "89.5 FM",
+      "genre": "Grooves Globais e Soul",
+      "playlistUrl": "https://open.spotify.com/playlist/4ApoK9x0gGBrzsRwYLdBUp",
+      "accentPrimary": "#60A5FA",
+      "accentSecondary": "#F5E6C8",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Star Chasers",
+          "artist": "4hero",
+          "spotifyUri": "spotify:track:5AoOfPXUZpQr7SPWFldB9f",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Maktoub",
+          "artist": "Alewya",
+          "spotifyUri": "spotify:track:2oiLDyYVLnUUDKcdnLm9va",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Skhaftin' Saka Fonque",
+          "artist": "Atmos Blaq",
+          "spotifyUri": "spotify:track:2PPPgDip0zSXqpt5vWk980",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "What You Won't Do for Love",
+          "artist": "Bobby Caldwell",
+          "spotifyUri": "spotify:track:6Dk5fHTvH897XrVzCO64Mx",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "International Man",
+          "artist": "Champion, BAKEY, Jamakabi",
+          "spotifyUri": "spotify:track:6jWgK2vZf9sRbX6jxaZDot",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Hold Tight",
+          "artist": "Change",
+          "spotifyUri": "spotify:track:586ADgCYMhsW8hux5g7ekV",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Glad To Know You (Todd Terje Re-Edit)",
+          "artist": "Chaz Jankel",
+          "spotifyUri": "spotify:track:10JPaE3ysFMgIp5thsIYj9",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Atmosphere Strut",
+          "artist": "Cloud One",
+          "spotifyUri": "spotify:track:1aepkYPqLWGTCLnRGSRkRB",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Moral Tem Hora (Ray Mang Edit)",
+          "artist": "Cristina Camargo",
+          "spotifyUri": "spotify:track:3hKSruI8Nl1lotngDEMPwW",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Free As The Wind",
+          "artist": "The Crusaders",
+          "spotifyUri": "spotify:track:4Uvi0dLlajo5hz1Vsnu7Cc",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Kamikazi",
+          "artist": "D'Angelo",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Rebirth of Slick (Cool Like Dat)",
+          "artist": "Digable Planets",
+          "spotifyUri": "spotify:track:26q6YTrXt9l8qshIveiTX9",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Yoppa Ratta",
+          "artist": "DONGURIZU",
+          "spotifyUri": "spotify:track:117OGGbxlfymL40prwoRgZ",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Love From The Sun (Louie Vega's We Out Here Edit)",
+          "artist": "Elements Of Life ft. Rahsaan Patterson & Cindy Mizelle",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "SLoPE VIP",
+          "artist": "Facta ft. Warrior Queen & Killa P",
+          "spotifyUri": "spotify:track:20ljzvUp8huIzKVWABVj72",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Brasil da Capoeira",
+          "artist": "fejao & Samtheman",
+          "spotifyUri": "spotify:track:7jw1ulqeFHiE1QxzfMQTNV",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Del Oro",
+          "artist": "Floating Points",
+          "spotifyUri": "spotify:track:3YGFZ8rIsAA5zQvvoeCaW0",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "If There Are Health Food Stores, Then What Is Everything Else",
+          "artist": "Food Courts",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Don't Send Me Away",
+          "artist": "Garfield Fleming",
+          "spotifyUri": "spotify:track:1VQ4vNasNIrgOKjVpb1aVM",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Think Twice (4hero Remix)",
+          "artist": "Gilles Peterson's Havana Cultura Band ft. Danay & Carina",
+          "spotifyUri": "spotify:track:3pl1nZkIujXwwpPUXVQRqe",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Japan Greatly",
+          "artist": "IZCO ft. Reek0 & S.I",
+          "spotifyUri": "spotify:track:43vHd3oZrp6poot3Us3o6t",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Smile",
+          "artist": "Jamiroquai",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Don't You Know",
+          "artist": "Jan Hammer Group",
+          "spotifyUri": "spotify:track:3T37jKtvQzNExmz3DuQNoz",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "SAMURAI (Samba House Remix)",
+          "artist": "Jazztronik",
+          "spotifyUri": "spotify:track:3oU5xstZ6kYJchc1igHRBx",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Stone Kold Krazy Luuv",
+          "artist": "Jesse Johnson & DāM-FunK",
+          "spotifyUri": "spotify:track:2mLHtW9nUOtZPvYcW1iqFo",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "REBIRTH OF SLICK (COOL LIKE DAT)",
+          "artist": "Kassa Overall",
+          "spotifyUri": "spotify:track:3h1DfQK2IVd5DYJZ0MYGgc",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Yu Done Know (Jingle)",
+          "artist": "Klash & Brown",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Lion",
+          "artist": "Lil Simz & Obongjayar",
+          "spotifyUri": "spotify:track:2JnMEz1aD9m6bZAXUXFliU",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Qué es lo que Hare para Amarte",
+          "artist": "Luis Antonio Diaz y Su Sol Banda",
+          "spotifyUri": "spotify:track:6LU6HX9e3o4koTjy7oY8a6",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "MILITANT DON",
+          "artist": "Mala & Magugu",
+          "spotifyUri": "spotify:track:1RK1JHqD8Ean7WAmvPAQxJ",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Do It For You",
+          "artist": "Moses Ideka & phil",
+          "spotifyUri": "spotify:track:4ZxdIXCycwS16uEaO4Mlby",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Thank You Deeply",
+          "artist": "Mystery Tiime",
+          "spotifyUri": "spotify:track:3M5WV9RArpmgbIOhgUi0Xe",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Fanga",
+          "artist": "Narasimha",
+          "spotifyUri": "spotify:track:2DykxprHbMOi4HlOGVXBo3",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "NO ME BUSQUES",
+          "artist": "Omar Apollo",
+          "spotifyUri": "spotify:track:4uJTuWY1iJmyXWUtBPEKKt",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Ain't It Time",
+          "artist": "Queen Yahna",
+          "spotifyUri": "spotify:track:5mYy5dzgXln1otSdy54scD",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "The First Time Ever I Saw Your Face",
+          "artist": "Roberta Flack",
+          "spotifyUri": "spotify:track:0SxFyA4FqmEQqZVuAlg8lf",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "McDonalds Drug Money",
+          "artist": "Roy Ayers, Thundercat, Om'Mas Keith",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "Aaj Shanibar",
+          "artist": "Rupa",
+          "spotifyUri": "spotify:track:31KWQUc0jo0qjZeqduEovA",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "Si Phan Don Lovers Rock",
+          "artist": "Srirajah Sound System ft. Molam Inteng Keawbuala",
+          "spotifyUri": "spotify:track:6gnBgbgX4jSVsfULh2fg41",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "I'm a Sucker For Your Love",
+          "artist": "Teena Marie",
+          "spotifyUri": "spotify:track:43WdNWCjQvpBgjG6xp6yVU",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "MY LOVE YOUR LOVE",
+          "artist": "ZENA",
+          "spotifyUri": "spotify:track:1KPqm1lab1tBfx0m87M9xR",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "gloriana_blues",
+      "name": "Gloriana Blues Radio",
+      "frequencyMhz": 90.3,
+      "frequency": "90.3 FM",
+      "genre": "Blues Elétrico",
+      "playlistUrl": "https://open.spotify.com/playlist/3c8M2Tjt3yFoQQiS9OFluB",
+      "accentPrimary": "#0EA5E9",
+      "accentSecondary": "#F5E6C8",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Ice Pick",
+          "artist": "Albert Collins",
+          "spotifyUri": "spotify:track:1dKq88GgzR5cswI1zqzf6X",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Chains and Things",
+          "artist": "B.B. King",
+          "spotifyUri": "spotify:track:5x7Oxaa9EEIx9nw17CC5yW",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Bumble Bee",
+          "artist": "Big Mama Thornton",
+          "spotifyUri": "spotify:track:01M7xCTHHJyWVdyN7fCfvd",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "I'm a Man",
+          "artist": "Bo Diddley",
+          "spotifyUri": "spotify:track:760clbeDBWmBsBLbszWuNZ",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Stone Crazy",
+          "artist": "Buddy Guy",
+          "spotifyUri": "spotify:track:5goa9CsIDXc9G0Df9dL9ft",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "One Scotch, One Bourbon, One Beer",
+          "artist": "Champion Jack Dupree",
+          "spotifyUri": "spotify:track:7HuxOLIN2PTcmbebTbAUdf",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Blue Guitar",
+          "artist": "Earl Hooker",
+          "spotifyUri": "spotify:track:302TFw9xPEEwflzVvAA4w6",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Trouble In Mind",
+          "artist": "Ella Fitzgerald",
+          "spotifyUri": "spotify:track:32pngFraOqrDQs89J1jhuD",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Yonder Wall",
+          "artist": "Freddie King",
+          "spotifyUri": "spotify:track:2vKadnRjDi4F56pHspv9u1",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Smokestack Lightnin'",
+          "artist": "Howlin' Wolf",
+          "spotifyUri": "spotify:track:2HUZVffVPXvqnrml0gXggp",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "That's All Right",
+          "artist": "Jimmy Rogers",
+          "spotifyUri": "spotify:track:5MU3vcXv3EUpW6Ig2Lwsvs",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Boogie Chillen'",
+          "artist": "John Lee Hooker",
+          "spotifyUri": "spotify:track:7mgHtfsY6YE6WwgJOLSGrL",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Dimples",
+          "artist": "John Lee Hooker",
+          "spotifyUri": "spotify:track:3OyxUMxuQbVxan8dwrYVFG",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Feels So Good #1",
+          "artist": "Junior Kimbrough",
+          "spotifyUri": "spotify:track:7HQhevzEGXpA3a7kV2o724",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Bright Lights, Big City",
+          "artist": "Keith Richards",
+          "spotifyUri": "spotify:track:2X67K1KTLBg9EU2dMUQC42",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "I Got What It Takes",
+          "artist": "Koko Taylor",
+          "spotifyUri": "spotify:track:7eHmvVFIPHGhTx9HMAPlIx",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Back to New Orleans",
+          "artist": "Lightnin' Hopkins",
+          "spotifyUri": "spotify:track:6brUmRUO5rLKLAZuJoogoX",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Hoodoo Blues",
+          "artist": "Lightnin' Slim",
+          "spotifyUri": "spotify:track:1RyYY5MbV639BLWpFQnP2V",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Me and My Chauffeur Blues",
+          "artist": "Little Walter, Memphis Minnie",
+          "spotifyUri": "spotify:track:18mHnxYVV4UFtlKOsJfDOH",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Got My Mojo Working",
+          "artist": "Muddy Waters",
+          "spotifyUri": "spotify:track:18n0zch7bRo453Iwq98xYf",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Didn't It Rain",
+          "artist": "Sister Rosetta Tharpe, Marie Knight, Sam Price Trio",
+          "spotifyUri": "spotify:track:3MxAT7MRx7V0CL3tVtJby1",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Baby Scratch My Back",
+          "artist": "Slim Harpo",
+          "spotifyUri": "spotify:track:5Ndppazx9SQy5wacxBxmlN",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Bring It On Home",
+          "artist": "Sonny Boy Williamson II",
+          "spotifyUri": "spotify:track:1aHR9fHIvmcNQ9oOVqQExT",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "stockyard_fm",
+      "name": "Stockyard FM",
+      "frequencyMhz": 91.9,
+      "frequency": "91.9 FM",
+      "genre": "Indie e Eletrônica",
+      "playlistUrl": "https://open.spotify.com/playlist/0ucRAshJq2766BsHYvetMx",
+      "accentPrimary": "#38E8C6",
+      "accentSecondary": "#D8DEE9",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "All U Writers",
+          "artist": "!!!",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Playa Rosa Theme",
+          "artist": "Alex Frankel",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Paradise",
+          "artist": "ANOTR",
+          "spotifyUri": "spotify:track:35zBE6B2fTGuYsFPfnLx1l",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Never Come Back",
+          "artist": "Caribou",
+          "spotifyUri": "spotify:track:0Ej6OBBtMvhjaJvtt1vtUt",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "No Stress",
+          "artist": "CMD/CTRL",
+          "spotifyUri": "spotify:track:51dkS4zglcRYkPiWBDZSic",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Interesting",
+          "artist": "The Dare",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Space Invaders",
+          "artist": "Digitalism",
+          "spotifyUri": "spotify:track:42kdM3qLmo1mIrHiqCG2tI",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Inner Light",
+          "artist": "Elderbrook, Bob Moses",
+          "spotifyUri": "spotify:track:40tPP3K10yMZxwnT65REKj",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "There Is Only Us",
+          "artist": "Favored Nations",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Only One",
+          "artist": "Fcukers",
+          "spotifyUri": "spotify:track:2Df1qZun61Mrj4xo6ndtTy",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Emerge",
+          "artist": "Fischerspooner",
+          "spotifyUri": "spotify:track:3bI1g9RRpYnrBzLvnaq2pl",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Bring Me Down",
+          "artist": "Fred Jesse",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Off The Grid",
+          "artist": "!!! ft. Meah Pace",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "STORM I",
+          "artist": "GENER8ION, Yung Lean",
+          "spotifyUri": "spotify:track:75kRRY9tR1RsymoFSbTFJB",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "NIGHTMARE",
+          "artist": "HEALTH",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Soon",
+          "artist": "Holy Ghost!",
+          "spotifyUri": "spotify:track:1OhSF4FqHP8QErLpjfbmMU",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Hungry Child",
+          "artist": "Hot Chip",
+          "spotifyUri": "spotify:track:4oUpMbVekidEUpVWOqWgr7",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Afterimage",
+          "artist": "Justice ft. RIMON",
+          "spotifyUri": "spotify:track:4IsbtqsROVspyi7kzh3Vkx",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "One Night/All Night",
+          "artist": "Justice, Tame Impala",
+          "spotifyUri": "spotify:track:2Oidi4pAbR9X81PBaV71N8",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Time Machine",
+          "artist": "Kitty Ca$h, Thundercat & James Fauntleroy",
+          "spotifyUri": "spotify:track:1BTGqLtcpfqI4IfkWxSNJi",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "North American Scum",
+          "artist": "LCD Soundsystem",
+          "spotifyUri": "spotify:track:29ufIwomYfLbWBxPMdaUZm",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "I WANNA BE YOUR SLAVE",
+          "artist": "Måneskin",
+          "spotifyUri": "spotify:track:4pt5fDVTg5GhEvEtlz9dKk",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Monroe",
+          "artist": "Mount Kimbie",
+          "spotifyUri": "spotify:track:2CFQhsE794KbbyROs5Iocx",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Across That Fine Line",
+          "artist": "Nation of Language",
+          "spotifyUri": "spotify:track:0naG5PyrfwJQ0xtuQ1BGCM",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "You Move Me",
+          "artist": "Neil Frances",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Good Lies",
+          "artist": "Overmono",
+          "spotifyUri": "spotify:track:1ZnghCVtXCrtmKJH32z4UK",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Even Angels Ghost",
+          "artist": "Overmono, Kindora",
+          "spotifyUri": "spotify:track:7z7ryj6ayB8z6MPKMm7JbT",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Illegal",
+          "artist": "PinkPantheress",
+          "spotifyUri": "spotify:track:1WmBVbFmLt0w6zPP37TeCG",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "French Dip",
+          "artist": "Psychic Mirrors",
+          "spotifyUri": "spotify:track:55JkJrxtTzB2WHvUXOw8s1",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Overpowered",
+          "artist": "Róisín Murphy",
+          "spotifyUri": "spotify:track:7di4QTqNCZjX4JUFKhWQsr",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "4eva",
+          "artist": "Shygirl, Empress Of & Kingdom",
+          "spotifyUri": "spotify:track:36cJT1XQw11vx8QIAHsj2Z",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "internet $tar",
+          "artist": "Slayyyter",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "MILLION DOLLAR BABY",
+          "artist": "Tommy Richman",
+          "spotifyUri": "spotify:track:5AJ9hqTS2wcFQCELCFRO7A",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Do It",
+          "artist": "underscores",
+          "spotifyUri": "spotify:track:4BBL8YQ1SUhSbcsEguX8kL",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "mangetout (The Dare Remix)",
+          "artist": "Wet Leg, The Dare",
+          "spotifyUri": "spotify:track:7gxJ3kIFC622QXk6u6HvTF",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Abu Simbel",
+          "artist": "WhoMadeWho, Rampa",
+          "spotifyUri": "spotify:track:4WJ4jbkCbsgmeWPGRLJta6",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "What Love Is",
+          "artist": "Zimmer90",
+          "spotifyUri": "spotify:track:6eF2psRQNVS3EbIZ1q5NV3",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "back_country",
+      "name": "Back Country Radio",
+      "frequencyMhz": 92.5,
+      "frequency": "92.5 FM",
+      "genre": "Country Clássico",
+      "playlistUrl": "https://open.spotify.com/playlist/1E47L4F73zJKRuoxYQpUW7",
+      "accentPrimary": "#D97736",
+      "accentSecondary": "#F5E6C8",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Let Your Love Flow",
+          "artist": "The Bellamy Brothers",
+          "spotifyUri": "spotify:track:064SVQsmWl5EF0zahmzkQk",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Need a Little Time Off for Bad Behavior",
+          "artist": "David Allan Coe",
+          "spotifyUri": "spotify:track:2XuG6qXo9WZHn9O2QUxeTM",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "You Can Have Her",
+          "artist": "George Jones, Johnny Paycheck",
+          "spotifyUri": "spotify:track:7EOVhRHqIg2DlPwb1f1Pml",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "The Fireman",
+          "artist": "George Strait",
+          "spotifyUri": "spotify:track:5CwZU4BVFX0dyqG1gKfHHr",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Rhinestone Cowboy",
+          "artist": "Glen Campbell",
+          "spotifyUri": "spotify:track:0VwTeYNjcl30DyQlt3GPe0",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "A Country Boy Can Survive",
+          "artist": "Hank Williams, Jr.",
+          "spotifyUri": "spotify:track:77dcKrzRUI02XjHd2okARp",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "I've Been Down",
+          "artist": "Hank Williams, Jr.",
+          "spotifyUri": "spotify:track:2Wgg8XEn4DBfbQy0tEIkPi",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "The Conversation",
+          "artist": "Hank Williams, Jr., Waylon Jennings",
+          "spotifyUri": "spotify:track:7GIBwtwVahJvvpot8g4Z4V",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "When You're Hot, You're Hot",
+          "artist": "Jerry Reed",
+          "spotifyUri": "spotify:track:5ldIPwQS9zj3UpUdPQ7CB4",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Is There Any Way (You'd Stay Forever)",
+          "artist": "Jessi Colter",
+          "spotifyUri": "spotify:track:4O3FDesF71vPuY3a34l5aD",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Pickup Man",
+          "artist": "Joe Diffie",
+          "spotifyUri": "spotify:track:60w5eL1G4Or7LlTSrR5r8a",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Someone to Give My Love To",
+          "artist": "Johnny Paycheck",
+          "spotifyUri": "spotify:track:2Cc2pcZcLpfgHnPMFs4tzh",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Love Is Alive",
+          "artist": "The Judds",
+          "spotifyUri": "spotify:track:2cD3pqgT9Yn4GUcGflMYdk",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Walk Softly On This Heart Of Mine",
+          "artist": "The Kentucky Headhunters",
+          "spotifyUri": "spotify:track:5yma4EpKYJ4r6jXhebUzh2",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Don't Come Home A-Drinkin' (With Lovin' On Your Mind)",
+          "artist": "Loretta Lynn",
+          "spotifyUri": "spotify:track:1Ch2cPleHoVVXLVRRrGF6o",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Louisiana Saturday Night",
+          "artist": "Mel McDaniel",
+          "spotifyUri": "spotify:track:50PU05RTGva8laKDwxED9Y",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Stop The World And Let Me Off",
+          "artist": "Merle Haggard",
+          "spotifyUri": "spotify:track:3JRk1Mcrgk5odqu3uZSfdy",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Tennessee Flat Top Box",
+          "artist": "Rosanne Cash",
+          "spotifyUri": "spotify:track:3mvceoVepgscXHh7qhYbEh",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Talkin' to Myself Again",
+          "artist": "Tammy Wynette",
+          "spotifyUri": "spotify:track:5whNhiIyzbPFz11Vq1kfFj",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Polk Salad Annie",
+          "artist": "Tony Joe White",
+          "spotifyUri": "spotify:track:0jtz7Ia3HahOqXWnKad0rn",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Gold Dust Woman",
+          "artist": "Waylon Jennings",
+          "spotifyUri": "spotify:track:2ektNTZPN9KgOLt1CwnWxY",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Thanks To The Cathouse (I'm In The Doghouse With You)",
+          "artist": "Waylon Jennings",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Waymore's Blues",
+          "artist": "Waylon Jennings",
+          "spotifyUri": "spotify:track:5LDu7vZQ2umxl4T9etcHrj",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Just to Satisfy You",
+          "artist": "Waylon Jennings, Willie Nelson",
+          "spotifyUri": "spotify:track:2aRaNcTqICfwz9hvqaxr3Z",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "vcrr",
+      "name": "VCRR",
+      "frequencyMhz": 93.5,
+      "frequency": "93.5 FM",
+      "genre": "Hip-Hop, Trap e Drill",
+      "playlistUrl": "https://open.spotify.com/playlist/6lSAClu0E0l9xs7aa4MnOU",
+      "accentPrimary": "#FACC15",
+      "accentSecondary": "#D8DEE9",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Cookin",
+          "artist": "21 Savage",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Soak City",
+          "artist": "310babii ft. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan",
+          "spotifyUri": "spotify:track:2EYdheS1WcwbBv8bRmbvvW",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Dance With Me",
+          "artist": "A Boogie Wit da Hoodie ft. elkan",
+          "spotifyUri": "spotify:track:2gKi3NbZSf7aFjaQ3C94Yj",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "FLACKITO JODYE",
+          "artist": "A$AP Rocky ft. Tokischa",
+          "spotifyUri": "spotify:track:5evBKaW1C74pRKBoQIyZ8C",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "I'm A Monster",
+          "artist": "ATL Jacob",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Cyclone",
+          "artist": "Baby Bash ft. T-Pain",
+          "spotifyUri": "spotify:track:0x1LCpY9Rgeq97VPajm81B",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Friend Do Remix",
+          "artist": "Belly Gang Kushington ft. YKNiece",
+          "spotifyUri": "spotify:track:1HmpFowQR9dq4wzNdfzmnY",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Dale",
+          "artist": "Bodega Flee ft. Chucky73 & DGLO73",
+          "spotifyUri": "spotify:track:6BIPSRVAgjAkG5AfHKoyUV",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Wipe Me Down (Remix)",
+          "artist": "Boosie Badazz ft. Foxx, Webbie & Lil Boosie",
+          "spotifyUri": "spotify:track:1csF3mqDAQ33FuLJhV4ESS",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Left Wrist",
+          "artist": "BossMan Dlow",
+          "spotifyUri": "spotify:track:0gcAyqZDuk9KzKHMYDibtj",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Mr. Pot Scraper",
+          "artist": "BossMan Dlow",
+          "spotifyUri": "spotify:track:6PmqCt2fO80OojY5eGS2X3",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Shake Dat Ass (Twerk Song)",
+          "artist": "BossMan Dlow",
+          "spotifyUri": "spotify:track:1vkpe29DP5EvAxYnWVq5C1",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Go Go Go",
+          "artist": "BunnaB",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Don't Chart",
+          "artist": "Cardi B",
+          "spotifyUri": "spotify:track:4NaBitL0J4PBSODIL1sUg7",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Outside",
+          "artist": "Cardi B",
+          "spotifyUri": "spotify:track:139nLHDFZNr3anx8CpUy7u",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Up",
+          "artist": "Cardi B",
+          "spotifyUri": "spotify:track:1XXimziG1uhM0eDNCZCrUl",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Rock N Roll",
+          "artist": "Central Cee",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "BAND4BAND",
+          "artist": "Central Cee & Lil Baby",
+          "spotifyUri": "spotify:track:70TGNwQDvF5b6GQWlYPr8p",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Faneto",
+          "artist": "Chief Keef",
+          "spotifyUri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Players",
+          "artist": "Coi Leray",
+          "spotifyUri": "spotify:track:6UN73IYd0hZxLi8wFPMQij",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "FLA Flow",
+          "artist": "Denzel Curry ft. 454",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "BILLS PAID",
+          "artist": "DJ Khaled ft. Latto & City Girls",
+          "spotifyUri": "spotify:track:0JiLQRLOeWQdPC9rVpOqqo",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "TF?",
+          "artist": "Don Toliver",
+          "spotifyUri": "spotify:track:5W73OtEOh5QPw3GpUwZ4mI",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "NOKIA",
+          "artist": "Drake",
+          "spotifyUri": "spotify:track:60gXcKYw48lMKCA5mChzK9",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Nonstop",
+          "artist": "Drake",
+          "spotifyUri": "spotify:track:0TlLq3lA83rQOYtrqBqSct",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Wassup Gway",
+          "artist": "Famous Sally & YB",
+          "spotifyUri": "spotify:track:0CtuA9sDnOAU3NM8bHIMyu",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Unforgettable",
+          "artist": "French Montana, Swae Lee",
+          "spotifyUri": "spotify:track:3B54sVLJ402zGa6Xm4YGNe",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "712PM",
+          "artist": "Future",
+          "spotifyUri": "spotify:track:3FSwpQ9dBZBeBV6UdYHI2R",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Xanny Family",
+          "artist": "Future",
+          "spotifyUri": "spotify:track:0BzDQgmeRdA4V71VhfBvXT",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "All da Smoke",
+          "artist": "Future & Young Thug",
+          "spotifyUri": "spotify:track:1wWRtPIKD7ZNvtsrzLyTev",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Fried (She a Vibe)",
+          "artist": "Future, Metro Boomin",
+          "spotifyUri": "spotify:track:28xOPIPw0joNPwYd0asIT5",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Type Shit",
+          "artist": "Future, Metro Boomin, Travis Scott & Playboi Carti",
+          "spotifyUri": "spotify:track:28drn6tQo95MRvO0jQEo5C",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "TGIF",
+          "artist": "GloRilla",
+          "spotifyUri": "spotify:track:2hKYtHbwYOSjvYQhVdUpdQ",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "WHATCHU KNOW ABOUT ME",
+          "artist": "GloRilla, Sexyy Red",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "COUNT UP",
+          "artist": "Gunna",
+          "spotifyUri": "spotify:track:77er9Mx3nLca8RcfpGrgvv",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "RCKSTRL!VING",
+          "artist": "HXG ft. Tana & Quavo",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "Back On The Road",
+          "artist": "Icewear Vezzo",
+          "spotifyUri": "spotify:track:3t28pPwRuFHYbjA6NRqlSi",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "All There",
+          "artist": "Jeezy ft. Bankroll Fresh",
+          "spotifyUri": "spotify:track:4l5lF04xjhTfYSopCXc4FU",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "All There",
+          "artist": "Jeezy ft. Bankroll Fresh",
+          "spotifyUri": "spotify:track:4l5lF04xjhTfYSopCXc4FU",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "GMA",
+          "artist": "JT",
+          "spotifyUri": "spotify:track:0wcHjDyKbllhDc7PpvdtU9",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "2 Phones",
+          "artist": "Kevin Gates",
+          "spotifyUri": "spotify:track:0wdKiSBUT7aZkXUIdJWcwC",
+          "durationSec": 210
+        },
+        {
+          "n": 42,
+          "title": "DUMMY (Prod. Tay Keith)",
+          "artist": "Key Glock",
+          "spotifyUri": "spotify:track:3MeZ6RlUUq95xFutvvZ9n2",
+          "durationSec": 210
+        },
+        {
+          "n": 43,
+          "title": "Maybach Coupe",
+          "artist": "Key Glock & Tay Keith",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 44,
+          "title": "My Neck, My Back (Lick It)",
+          "artist": "Khia",
+          "spotifyUri": "spotify:track:5r29mFrurlVBbqJzjr2XW6",
+          "durationSec": 210
+        },
+        {
+          "n": 45,
+          "title": "No Flockin’",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:34oWbFBfGEElvgO0a5c9V4",
+          "durationSec": 210
+        },
+        {
+          "n": 46,
+          "title": "Skrilla",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:5PyhIVD3WFiEQQTG36Tfch",
+          "durationSec": 210
+        },
+        {
+          "n": 47,
+          "title": "Super Gremlin",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:4A8cWXxKfIL3lAyUDzXbCF",
+          "durationSec": 210
+        },
+        {
+          "n": 48,
+          "title": "Let's Rock",
+          "artist": "Kodak Black & Don Toliver",
+          "spotifyUri": "spotify:track:3MHXtz0Qu0ksVGcvlp7Mfu",
+          "durationSec": 210
+        },
+        {
+          "n": 49,
+          "title": "Roll in Peace",
+          "artist": "Kodak Black, XXXTENTACION",
+          "spotifyUri": "spotify:track:40oKW22ZNNkEdZLJTScaQI",
+          "durationSec": 210
+        },
+        {
+          "n": 50,
+          "title": "Big Mama (2nd Half Only)",
+          "artist": "Latto",
+          "spotifyUri": "spotify:track:2mENMm2Lo4N9S8M9toyEPy",
+          "durationSec": 210
+        },
+        {
+          "n": 51,
+          "title": "Brokey",
+          "artist": "Latto",
+          "spotifyUri": "spotify:track:1JF8LkQWZ8grXb2emqrNKn",
+          "durationSec": 210
+        },
+        {
+          "n": 52,
+          "title": "50 Bands",
+          "artist": "Latto ft. Flo Milli",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 53,
+          "title": "No Sucker",
+          "artist": "Lil Baby & Moneybagg Yo",
+          "spotifyUri": "spotify:track:4m5I2K5aWgqdFQx2KHe6AZ",
+          "durationSec": 210
+        },
+        {
+          "n": 54,
+          "title": "Dum, Dumb, and Dumber",
+          "artist": "Lil Baby, Young Thug, Future",
+          "spotifyUri": "spotify:track:4IKvw1OdeTJIN3g4zWE38f",
+          "durationSec": 210
+        },
+        {
+          "n": 55,
+          "title": "Just Wanna Rock",
+          "artist": "Lil Uzi Vert",
+          "spotifyUri": "spotify:track:4FyesJzVpA39hbYvcseO2d",
+          "durationSec": 210
+        },
+        {
+          "n": 56,
+          "title": "Love Me",
+          "artist": "Lil Wayne, Drake, Future",
+          "spotifyUri": "spotify:track:2XHzzp1j4IfTNp1FTn7YFg",
+          "durationSec": 210
+        },
+        {
+          "n": 57,
+          "title": "Bitcoin",
+          "artist": "Liro 100",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 58,
+          "title": "PA QUE LO BAILES (BAILALO ROCKY)",
+          "artist": "Lomiiel",
+          "spotifyUri": "spotify:track:6LAE0cwzbk9Gr1uexKnA2B",
+          "durationSec": 210
+        },
+        {
+          "n": 59,
+          "title": "Dreams and Nightmares",
+          "artist": "Meek Mill",
+          "spotifyUri": "spotify:track:42zd6DYQ4o4SECmTITrM1U",
+          "durationSec": 210
+        },
+        {
+          "n": 60,
+          "title": "T-Shirt",
+          "artist": "Migos",
+          "spotifyUri": "spotify:track:1rkfJLgTlB6XYNjgZ0sVaK",
+          "durationSec": 210
+        },
+        {
+          "n": 61,
+          "title": "Bad and Boujee",
+          "artist": "Migos & Lil Uzi Vert",
+          "spotifyUri": "spotify:track:0M9ydKzuF3oZTfYYPfaGX1",
+          "durationSec": 210
+        },
+        {
+          "n": 62,
+          "title": "ROBOCOP",
+          "artist": "Moreno ITF",
+          "spotifyUri": "spotify:track:3Cjo3lEK2jIqwONDuuhXdG",
+          "durationSec": 210
+        },
+        {
+          "n": 63,
+          "title": "One of Them Ones",
+          "artist": "Mustard ft. Quavo & Rob49",
+          "spotifyUri": "spotify:track:0liylYGxm92m9Bz4PnW9xU",
+          "durationSec": 210
+        },
+        {
+          "n": 64,
+          "title": "GASS",
+          "artist": "Nemzzz ft. Travis Scott",
+          "spotifyUri": "spotify:track:4TtFvGGps7haO0XbmhVz2y",
+          "durationSec": 210
+        },
+        {
+          "n": 65,
+          "title": "I Just Came To Pop It",
+          "artist": "Offset",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 66,
+          "title": "AHH YEA",
+          "artist": "Playboi Carti",
+          "spotifyUri": "spotify:track:5tLZfwzwK8KxoBsNwbNFDI",
+          "durationSec": 210
+        },
+        {
+          "n": 67,
+          "title": "WHIM WHAMIEE",
+          "artist": "PLUTO & YKNIECE",
+          "spotifyUri": "spotify:track:4eULTkHVLAhn5J5DOSNbdP",
+          "durationSec": 210
+        },
+        {
+          "n": 68,
+          "title": "7.62 God",
+          "artist": "Pooh Shiesty",
+          "spotifyUri": "spotify:track:7w77k7yCaDOMe25fYxnzit",
+          "durationSec": 210
+        },
+        {
+          "n": 69,
+          "title": "Got Dat",
+          "artist": "Pooh Shiesty",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 70,
+          "title": "Dior",
+          "artist": "Pop Smoke",
+          "spotifyUri": "spotify:track:3702l19pLmnSRKFEzDnVeM",
+          "durationSec": 210
+        },
+        {
+          "n": 71,
+          "title": "Help Me",
+          "artist": "Real Boston Richey",
+          "spotifyUri": "spotify:track:487JCvAXVblflZyDJn3fSp",
+          "durationSec": 210
+        },
+        {
+          "n": 72,
+          "title": "Hustlin'",
+          "artist": "Rick Ross",
+          "spotifyUri": "spotify:track:3hQCHzkE5oSA3F1xM8bpcM",
+          "durationSec": 210
+        },
+        {
+          "n": 73,
+          "title": "B.M.F. (Blowin’ Money Fast)",
+          "artist": "Rick Ross ft. Styles P",
+          "spotifyUri": "spotify:track:35QGdv6aFbIaLM0Ozr3rHt",
+          "durationSec": 210
+        },
+        {
+          "n": 74,
+          "title": "Boss Shit",
+          "artist": "RushDee, ATL Jacob, Big Boss Vette",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 75,
+          "title": "Hoochie Coochie",
+          "artist": "Sexyy Red",
+          "spotifyUri": "spotify:track:7ygjfxmmkgPN0nbyYOMD2T",
+          "durationSec": 210
+        },
+        {
+          "n": 76,
+          "title": "SkeeYee",
+          "artist": "Sexyy Red",
+          "spotifyUri": "spotify:track:7icwQvajsokotDfM3tefW6",
+          "durationSec": 210
+        },
+        {
+          "n": 77,
+          "title": "Pound Town",
+          "artist": "Sexyy Red, Tay Keith",
+          "spotifyUri": "spotify:track:26cQkxTmCeXaKoOLnIMR26",
+          "durationSec": 210
+        },
+        {
+          "n": 78,
+          "title": "Mo Bamba",
+          "artist": "Sheck Wes",
+          "spotifyUri": "spotify:track:1xzBco0xcoJEDXktl7Jxrr",
+          "durationSec": 210
+        },
+        {
+          "n": 79,
+          "title": "CASHOUT",
+          "artist": "SoFaygo",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 80,
+          "title": "She Make It Clap (Remix)",
+          "artist": "Soulja Boy & French Montana",
+          "spotifyUri": "spotify:track:0S7eavOH2yPKEotR7SYpob",
+          "durationSec": 210
+        },
+        {
+          "n": 81,
+          "title": "OFF MY CHEST",
+          "artist": "Stevie J",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 82,
+          "title": "IKYFL",
+          "artist": "Tee Grizzley",
+          "spotifyUri": "spotify:track:0su0OAiFQvsbw18Fy4ruoF",
+          "durationSec": 210
+        },
+        {
+          "n": 83,
+          "title": "RHYNO",
+          "artist": "Travis Scott",
+          "spotifyUri": "spotify:track:2QrLrUqdSg5njDVEqq5QFp",
+          "durationSec": 210
+        },
+        {
+          "n": 84,
+          "title": "SICKO MODE",
+          "artist": "Travis Scott",
+          "spotifyUri": "spotify:track:2xLMifQCjDGFmkHkpNLD9h",
+          "durationSec": 210
+        },
+        {
+          "n": 85,
+          "title": "CONTEST",
+          "artist": "Travis Scott & SoFaygo",
+          "spotifyUri": "spotify:track:7ydu79RLStYQTOi1OM6Dvg",
+          "durationSec": 210
+        },
+        {
+          "n": 86,
+          "title": "FE!N",
+          "artist": "Travis Scott, Playboi Carti",
+          "spotifyUri": "spotify:track:42VsgItocQwOQC3XWZ8JNA",
+          "durationSec": 210
+        },
+        {
+          "n": 87,
+          "title": "Can’t Fuck wit Me",
+          "artist": "Trick Daddy",
+          "spotifyUri": "spotify:track:17VmXC2yeInKF2CkW5VA9w",
+          "durationSec": 210
+        },
+        {
+          "n": 88,
+          "title": "O Let’s Do It",
+          "artist": "Waka Flocka Flame ft. Cap",
+          "spotifyUri": "spotify:track:0wCC06ziWEkYOif44iFggw",
+          "durationSec": 210
+        },
+        {
+          "n": 89,
+          "title": "Rake It Up",
+          "artist": "Yo Gotti, Nicki Minaj",
+          "spotifyUri": "spotify:track:4knL4iPxPOZjQzTUlELGSY",
+          "durationSec": 210
+        },
+        {
+          "n": 90,
+          "title": "Don Da Da",
+          "artist": "Young Nudy",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 91,
+          "title": "Digits",
+          "artist": "Young Thug",
+          "spotifyUri": "spotify:track:4cg1yakyRSIOjxKM2I7J1q",
+          "durationSec": 210
+        },
+        {
+          "n": 92,
+          "title": "WAKIN UP FLEX",
+          "artist": "Young Thug",
+          "spotifyUri": "spotify:track:6OX2yNczMDou6xvQCBmjjl",
+          "durationSec": 210
+        },
+        {
+          "n": 93,
+          "title": "That's It",
+          "artist": "Yung Lean ft. Future & Metro Boomin",
+          "spotifyUri": "spotify:track:45TB2WNxWu2X4MmqmCAJnF",
+          "durationSec": 210
+        },
+        {
+          "n": 94,
+          "title": "Blow a Check",
+          "artist": "Zoey Dollaz",
+          "spotifyUri": "spotify:track:3IKaK0z2lNVzX6gBH2ReDw",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "dirty_south",
+      "name": "Dirty South Classics",
+      "frequencyMhz": 95.7,
+      "frequency": "95.7 FM",
+      "genre": "Rap Sulista Clássico",
+      "playlistUrl": "https://open.spotify.com/playlist/66Z4iOuVmFQsLMFDekumMI",
+      "accentPrimary": "#F2B84B",
+      "accentSecondary": "#D97736",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "No Lie",
+          "artist": "2 Chainz, Drake",
+          "spotifyUri": "spotify:track:4Ox97hNeJSWFCZ8vp76vog",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Still Ballin' (Nitty Remix)",
+          "artist": "2Pac, Trick Daddy",
+          "spotifyUri": "spotify:track:5vU53TPzhzovjUL0oXoxZp",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Bling Bling",
+          "artist": "B.G. ft. Hot Boys & Big Tymers",
+          "spotifyUri": "spotify:track:5q186AzhWeOEoFnApajHgR",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "#1 Stunna",
+          "artist": "Big Tymers, Juvenile, Lil Wayne",
+          "spotifyUri": "spotify:track:7kBdenpTmgWfAz9clmBcok",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Pop Bottles",
+          "artist": "Birdman, Lil Wayne",
+          "spotifyUri": "spotify:track:1kEp3Po9RUPm11N5ITOUWx",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Bitch I'm Me",
+          "artist": "Brisco",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Holidae In",
+          "artist": "Chingy, Ludacris, Snoop Dogg",
+          "spotifyUri": "spotify:track:0FmCLEHfINGqwlyzvklNqy",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Choppa Style",
+          "artist": "Choppa Style ft. Master P",
+          "spotifyUri": "spotify:track:73oaAjfHAtUJDtul0QFlfs",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Knuck If You Buck",
+          "artist": "Crime Mob ft. Lil Scrappy",
+          "spotifyUri": "spotify:track:0RZXNlGPvfMo54fd6uCvAT",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Like A Pimp",
+          "artist": "David Banner, Lil' Flip",
+          "spotifyUri": "spotify:track:0DW5anNzTO7h0OlKqFsVQ6",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "White Tee",
+          "artist": "Dem Franchize Boyz",
+          "spotifyUri": "spotify:track:7xl8xYOCSc6Ukg6YFwi2zx",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Born N Raised",
+          "artist": "DJ Khaled, Trick Daddy, Rick Ross, Pitbull",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Step In The Arena",
+          "artist": "Gang Starr",
+          "spotifyUri": "spotify:track:7ktOcCYTypSCkMoYppOyTe",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Where Dem Dollas At",
+          "artist": "Gangsta Boo ft. DJ Paul & Juicy J",
+          "spotifyUri": "spotify:track:7foHBs2UUa9YX4UWQlOfiC",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Damn It Feels Good to Be a Gangsta",
+          "artist": "Geto Boys",
+          "spotifyUri": "spotify:track:6yT2ASWIfmPAAiIe6YhIRC",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "HelluvaLife",
+          "artist": "Gorilla Zoe, Gucci Mane, OJ da Juiceman",
+          "spotifyUri": "spotify:track:0hzamRAPFezrDRkq61WIdS",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Freaky Girl",
+          "artist": "Gucci Mane",
+          "spotifyUri": "spotify:track:5wTV2aPLlM3nB3GmEMiXZb",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Lemonade",
+          "artist": "Gucci Mane",
+          "spotifyUri": "spotify:track:0hmQY8NW6hNQWfkvZsa1e9",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Big Pimpin'",
+          "artist": "JAŸ-Z, UGK",
+          "spotifyUri": "spotify:track:39lMIe4qlccsam5GRY4NRn",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Seen It All",
+          "artist": "Jeezy, JAŸ-Z",
+          "spotifyUri": "spotify:track:0jkeRqlWciqKxU3iHQfdWj",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Who Dat",
+          "artist": "JT Money ft. Solé",
+          "spotifyUri": "spotify:track:2rbb3lOMI71NIMbJCS1wQQ",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Slow Motion",
+          "artist": "Juvenile, Soulja Slim",
+          "spotifyUri": "spotify:track:6ihObRBTB8xdSH2mlERtOX",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Skrilla",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:5PyhIVD3WFiEQQTG36Tfch",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "What U Gon' Do",
+          "artist": "Lil Jon & the Eastside Boyz ft. Lil Scrappy",
+          "spotifyUri": "spotify:track:1bTphHXspys3RvvRxfzzIc",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "A Milli",
+          "artist": "Lil Wayne",
+          "spotifyUri": "spotify:track:3uqinR4FCjLv28bkrTdNX5",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Back Then",
+          "artist": "Mike Jones",
+          "spotifyUri": "spotify:track:5krOROgmf8adn3SJzeKLZy",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Player's Ball",
+          "artist": "Outkast",
+          "spotifyUri": "spotify:track:1RXEb6UTxJ05RffnAWfUOE",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Freek-A-Leek",
+          "artist": "Petey Pablo",
+          "spotifyUri": "spotify:track:4UNhyW0R7qylxrF6Z0q2Tb",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Hustlin'",
+          "artist": "Rick Ross",
+          "spotifyUri": "spotify:track:3hQCHzkE5oSA3F1xM8bpcM",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Push It",
+          "artist": "Rick Ross",
+          "spotifyUri": "spotify:track:39SQnz9u6zd91nZdaPmmJK",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Dey Know",
+          "artist": "Shawty Lo",
+          "spotifyUri": "spotify:track:5pYALwLqMeP8sTabuR5PPi",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Side 2 Side",
+          "artist": "Three 6 Mafia",
+          "spotifyUri": "spotify:track:55gL8ViNVX3YX8nxv1L4Uw",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Hard Out Here for a Pimp",
+          "artist": "Three 6 Mafia, Paula Campbell",
+          "spotifyUri": "spotify:track:17ZCxegdCt1y0reBkHVmMB",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Rubber Band Man",
+          "artist": "T.I.",
+          "spotifyUri": "spotify:track:5Rkbnhwkb6oiqq1HQcXirN",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "I'm a Thug",
+          "artist": "Trick Daddy",
+          "spotifyUri": "spotify:track:6j2aNuhJJUnRj6UHcvn5PI",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Da Baddest Bitch",
+          "artist": "Trina",
+          "spotifyUri": "spotify:track:1rBittbf1aWwzeW28dI7Lv",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "What's Happenin!",
+          "artist": "Ying Yang Twins, Trick Daddy",
+          "spotifyUri": "spotify:track:5Sw4NiI7SniktcUwPweTvs",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "Shorty Wanna Ride",
+          "artist": "Young Buck",
+          "spotifyUri": "spotify:track:6Y9kdB2O0h9gq9y2vclsWT",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "It's Goin' Down",
+          "artist": "Yung Joc, Nitti",
+          "spotifyUri": "spotify:track:05Sgj1Hx03ZXc57gsV1kfX",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "afrobank_fm",
+      "name": "AfroBank FM",
+      "frequencyMhz": 96.3,
+      "frequency": "96.3 FM",
+      "genre": "Afrobeats e Amapiano",
+      "playlistUrl": "https://open.spotify.com/playlist/7E29Ra12LHZluIs4M6r1av",
+      "accentPrimary": "#22C55E",
+      "accentSecondary": "#F2B84B",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Assanssan",
+          "artist": "Alafia",
+          "spotifyUri": "spotify:track:5JfvXFNABme6onXGTavmbk",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Accuse",
+          "artist": "Alaska",
+          "spotifyUri": "spotify:track:3eGtq5RPLXV9XsV51yod6u",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Joha",
+          "artist": "Asake",
+          "spotifyUri": "spotify:track:5UwxpuGHkwiojKDaPC5ZNu",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "SEX BILLS BASS THRILLS",
+          "artist": "Ayra Starr",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Government",
+          "artist": "Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato",
+          "spotifyUri": "spotify:track:6GIS7ZcmRF994mnU0Fgi2O",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Bigger",
+          "artist": "Burna Boy",
+          "spotifyUri": "spotify:track:0wK8ZH0T9lvGiM3AaQDoah",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Giza",
+          "artist": "Burna Boy ft. Seyi Vibez",
+          "spotifyUri": "spotify:track:1JqxgXNhqWpFss7nZzlwOz",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Isaka (6am)",
+          "artist": "Ciza, Jazzwrld, Thukuthela",
+          "spotifyUri": "spotify:track:7c5uGV9Rys18JP2570ykTu",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Oe Batla Kae",
+          "artist": "De Mogul Sa ft. Ms Mo & Makhensa",
+          "spotifyUri": "spotify:track:0zaXGuUpwhbhvjBTvk0jFD",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Shay'sana",
+          "artist": "DJ Lag, Robot Boii, Kamo Mphela",
+          "spotifyUri": "spotify:track:5RowpzAMP5LGfXRQhBdMFv",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Kakalika",
+          "artist": "DopeNation",
+          "spotifyUri": "spotify:track:1p5F0slR5AF49EDX5o125x",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "From London to Lagos (Bayaka Remix)",
+          "artist": "Eparapo, Dele Sosimi, Bayaka (IT)",
+          "spotifyUri": "spotify:track:1PJEJSIHmf15Xe1hEf2n9d",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "YAWA",
+          "artist": "Fireboy DML",
+          "spotifyUri": "spotify:track:3x11dxRSmvNxq46e5IhNCO",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Run No More (A Vuo Mo)",
+          "artist": "Hugh Masekela",
+          "spotifyUri": "spotify:track:1PMFLROFdlNIvbbBbckDL4",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Keep On Dancing",
+          "artist": "Kiki Gyan",
+          "spotifyUri": "spotify:track:5PlvqfNqEeYkfUUVbuJNF6",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Goro City",
+          "artist": "Manu Dibango",
+          "spotifyUri": "spotify:track:0tY0DSIGsYHHKHFbQ0ZJwS",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "HOW FAR",
+          "artist": "NO11 & Ayjay bobo ft. Monochrome",
+          "spotifyUri": "spotify:track:0LtlZUDZ016cvT9Dp7J21j",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Tomorrow",
+          "artist": "Ntombi Ndaba",
+          "spotifyUri": "spotify:track:0TvTlguvpXe3h3RCiekArA",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Burning Jungle",
+          "artist": "Ofege",
+          "spotifyUri": "spotify:track:56AE1Xk5nLXNd2S2kMQoo6",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Holy Ghost",
+          "artist": "Omah Lay",
+          "spotifyUri": "spotify:track:0zVk3uuV9UhxAt48F3OL12",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Disco Hi-Life",
+          "artist": "Orlando Julius",
+          "spotifyUri": "spotify:track:2fHffzKfpQTTpeWBFoA1f8",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Sarama",
+          "artist": "Oumou Sangaré",
+          "spotifyUri": "spotify:track:0YLdjia2pEIPBdz3lEoM3a",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Gye Wani",
+          "artist": "Pat Thomas, Ebo Taylor",
+          "spotifyUri": "spotify:track:3btvwWoGAdEJonpeIP64Vq",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Milandu Bhe (Dr Moruti Remix)",
+          "artist": "Penny Penny",
+          "spotifyUri": "spotify:track:3YBkEOALP2x87s81HJxgsJ",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Do I (Remix)",
+          "artist": "Phyno & Burna Boy",
+          "spotifyUri": "spotify:track:5bzGTHcgxBVPuRNW5Yx1SX",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Bi Magni",
+          "artist": "Souley Kanté",
+          "spotifyUri": "spotify:track:4a6MI1fN42fwoyFVWRxrBM",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "No Discrimination",
+          "artist": "Tony Allen & The Afro Messengers",
+          "spotifyUri": "spotify:track:5vdgZh5SqpxLmyPJsRwT7T",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Wadibusa",
+          "artist": "Uncle Waffles ft. Royal MusiQ, OHP Sage, Pcee",
+          "spotifyUri": "spotify:track:4AWW74UqPDyH7V7S4qtmQx",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Fantastic Man",
+          "artist": "William Onyeabor",
+          "spotifyUri": "spotify:track:2B6945YOzaZaWncHmywJtO",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Black Pepper",
+          "artist": "Yoruba Singers",
+          "spotifyUri": "spotify:track:0qx1SfJic7CPKXqscCwC7Q",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Guap Up",
+          "artist": "Zaylevelten",
+          "spotifyUri": "spotify:track:7ioZ1rjKynldZlKl1vwH4p",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "v_rock",
+      "name": "V-Rock",
+      "frequencyMhz": 97.3,
+      "frequency": "97.3 FM",
+      "genre": "Classic e Hard Rock",
+      "playlistUrl": "https://open.spotify.com/playlist/4nE24Jc5HWZ4FRsiPt9GQe",
+      "accentPrimary": "#EF4444",
+      "accentSecondary": "#F2B84B",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Rockin' Into The Night",
+          "artist": "38 Special",
+          "spotifyUri": "spotify:track:1rWqtf1rOYiPEb9puv2bYd",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Sin City",
+          "artist": "AC/DC",
+          "spotifyUri": "spotify:track:3UQQ7g6J8fiMB7oldQzBoq",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Livin' On The Edge",
+          "artist": "Aerosmith",
+          "spotifyUri": "spotify:track:3Kv9uUVgt598jYAK79fPQb",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Roller",
+          "artist": "April Wine",
+          "spotifyUri": "spotify:track:3IgYJtwRkejW7mhAINRaay",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Rock ‘N' Roll Fantasy",
+          "artist": "Bad Company",
+          "spotifyUri": "spotify:track:71GMl3Q7U4JnrTqI9kfcoN",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Everybody Wants You",
+          "artist": "Billy Squier",
+          "spotifyUri": "spotify:track:1BUTAQyk9QsdvRDghyMTC9",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Shooting Shark",
+          "artist": "Blue Öyster Cult",
+          "spotifyUri": "spotify:track:2hIPXxsglGrqR1O7j4zt9H",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Shakedown",
+          "artist": "Bob Seger",
+          "spotifyUri": "spotify:track:303oOLP2Jf6M4rke52qItM",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Runaway",
+          "artist": "Bon Jovi",
+          "spotifyUri": "spotify:track:0X1sqQ652p1sceKM2nJlIJ",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Ride Like the Wind",
+          "artist": "Christopher Cross",
+          "spotifyUri": "spotify:track:7gUMShP1l20tC0xf17Zplk",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Rock The Casbah",
+          "artist": "The Clash",
+          "spotifyUri": "spotify:track:56KqaFSGTb7ifpt16t5Y1N",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Just Like Paradise",
+          "artist": "David Lee Roth",
+          "spotifyUri": "spotify:track:5ZY7Gug850kv4heJcWZGHM",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Comin' Under Fire",
+          "artist": "Def Leppard",
+          "spotifyUri": "spotify:track:3uzikCqfwbnNJ8JhtcJTVP",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Pour Some Sugar On Me",
+          "artist": "Def Leppard",
+          "spotifyUri": "spotify:track:1aZLIbKEdsyqxyD6iNcrbA",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Money For Nothing",
+          "artist": "Dire Straits",
+          "spotifyUri": "spotify:track:4nFNJmjfgBF7jwv2oBC45b",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Takin' It to the Streets",
+          "artist": "The Doobie Brothers",
+          "spotifyUri": "spotify:track:1WDgdCoNSN0fosaTaLGXKU",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Take Me Home Tonight",
+          "artist": "Eddie Money",
+          "spotifyUri": "spotify:track:7b4yGtR0rujvLi5EBfKKJ2",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Bad Love",
+          "artist": "Eric Clapton",
+          "spotifyUri": "spotify:track:185dxn5sEgOnBX5iwCDHkp",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Cocaine",
+          "artist": "Eric Clapton",
+          "spotifyUri": "spotify:track:2udGjDmpK1dH9VGyw7nrei",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Big Love",
+          "artist": "Fleetwood Mac",
+          "spotifyUri": "spotify:track:1cWilR7SC3qyfl6emCvYf0",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Urgent",
+          "artist": "Foreigner",
+          "spotifyUri": "spotify:track:08onVqQ8YicJ98Ycm1qoLf",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Get It Right Next Time",
+          "artist": "Gerry Rafferty",
+          "spotifyUri": "spotify:track:0o3HJmXnQPRX4jymsmk3sS",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Right Down the Line",
+          "artist": "Gerry Rafferty",
+          "spotifyUri": "spotify:track:2Xb6wJYGi0QXwURw5WWvI5",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Black Cars",
+          "artist": "Gino Vannelli",
+          "spotifyUri": "spotify:track:7Df7pMOhjAJ5xiWgq8eHJz",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Jump into the Fire",
+          "artist": "Harry Nilsson",
+          "spotifyUri": "spotify:track:3hgHrfMdtnLtH54HYTdNHF",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "I Want a New Drug",
+          "artist": "Huey Lewis & The News",
+          "spotifyUri": "spotify:track:0mZNKyrUmsrlDRoYHWsyMu",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Had a Dad",
+          "artist": "Jane's Addiction",
+          "spotifyUri": "spotify:track:3HVS01vPf5NMGS7ACAyEXv",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Thunder Island",
+          "artist": "Jay Ferguson",
+          "spotifyUri": "spotify:track:3FkQN4NyCFlfn7fWzBkWCj",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Find Your Way Back",
+          "artist": "Jefferson Starship",
+          "spotifyUri": "spotify:track:1QlHzR2Nl7gJlb4n3OrtrV",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Jack & Diane",
+          "artist": "John Mellencamp",
+          "spotifyUri": "spotify:track:43btz2xjMKpcmjkuRsvxyg",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Naughty Naughty",
+          "artist": "John Parr",
+          "spotifyUri": "spotify:track:7dyaRJOrRnfobcE5jxZgZz",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Heart To Heart",
+          "artist": "Kenny Loggins",
+          "spotifyUri": "spotify:track:2KaA0Tgl3RmQLzcvLEtzLH",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Living On A Thin Line",
+          "artist": "The Kinks",
+          "spotifyUri": "spotify:track:6Z9HVIvwKMEB1UoECSySdv",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Sure Know Something",
+          "artist": "Kiss",
+          "spotifyUri": "spotify:track:1HBDWCrQVjrALiOA5rILnE",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Go Insane",
+          "artist": "Lindsey Buckingham",
+          "spotifyUri": "spotify:track:143sH2crBs4fUQyRr8pjUm",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Lovin' Every Minute of It",
+          "artist": "Loverboy",
+          "spotifyUri": "spotify:track:1N9KAY1WftAtnTqbf8ULKZ",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "I Gotta Try",
+          "artist": "Michael McDonald",
+          "spotifyUri": "spotify:track:0qnfAVtzFPY0pOGYpTkZeY",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "Dr. Feelgood",
+          "artist": "Mötley Crüe",
+          "spotifyUri": "spotify:track:5dnwXK73BDZ0H2L06ZrKcE",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "Let My Love Open The Door",
+          "artist": "Pete Townshend",
+          "spotifyUri": "spotify:track:0otlwsD3mSogk7VJCTp6Kg",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "Nothin' But A Good Time",
+          "artist": "Poison",
+          "spotifyUri": "spotify:track:6G09JrmKdDAe29eSH8ZQmR",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "Driven To Tears",
+          "artist": "The Police",
+          "spotifyUri": "spotify:track:3ixzqclumr9K5ZY8xcdo0O",
+          "durationSec": 210
+        },
+        {
+          "n": 42,
+          "title": "Hammer To Fall",
+          "artist": "Queen",
+          "spotifyUri": "spotify:track:1OuuQNfGJ0KwD4KUJ7tuzj",
+          "durationSec": 210
+        },
+        {
+          "n": 43,
+          "title": "Lunatic Fringe",
+          "artist": "Red Rider",
+          "spotifyUri": "spotify:track:4rAnSE0E0f33unxXsQa5Fr",
+          "durationSec": 210
+        },
+        {
+          "n": 44,
+          "title": "Take It On the Run",
+          "artist": "REO Speedwagon",
+          "spotifyUri": "spotify:track:5gys5nzVQIYhgHIfiOJYva",
+          "durationSec": 210
+        },
+        {
+          "n": 45,
+          "title": "Emotional Rescue",
+          "artist": "The Rolling Stones",
+          "spotifyUri": "spotify:track:5IATbFZds3cbOx8YxuMuko",
+          "durationSec": 210
+        },
+        {
+          "n": 46,
+          "title": "Talking In Your Sleep",
+          "artist": "The Romantics",
+          "spotifyUri": "spotify:track:7fRvtXvJMpGfTLdF0M09a1",
+          "durationSec": 210
+        },
+        {
+          "n": 47,
+          "title": "Love the One You're With",
+          "artist": "Stephen Stills",
+          "spotifyUri": "spotify:track:3NNkJwiHucP5QyUEAIMXra",
+          "durationSec": 210
+        },
+        {
+          "n": 48,
+          "title": "Stranger",
+          "artist": "Stephen Stills",
+          "spotifyUri": "spotify:track:5QTCFAfdrJgaabRzWwNEHa",
+          "durationSec": 210
+        },
+        {
+          "n": 49,
+          "title": "Take The Money And Run",
+          "artist": "The Steve Miller Band",
+          "spotifyUri": "spotify:track:1ZhrREyOOeFV6TxDOyiPwu",
+          "durationSec": 210
+        },
+        {
+          "n": 50,
+          "title": "Freedom Overspill",
+          "artist": "Steve Winwood",
+          "spotifyUri": "spotify:track:7b4L2Hx4gAnpZvhhTBpJ9g",
+          "durationSec": 210
+        },
+        {
+          "n": 51,
+          "title": "Rooms on Fire",
+          "artist": "Stevie Nicks",
+          "spotifyUri": "spotify:track:0QVlQTzp10Tj4Xql9ZRJzo",
+          "durationSec": 210
+        },
+        {
+          "n": 52,
+          "title": "Too Much Time On My Hands",
+          "artist": "Styx",
+          "spotifyUri": "spotify:track:4hWUOIDHda9XOb1zDchftP",
+          "durationSec": 210
+        },
+        {
+          "n": 53,
+          "title": "Better Be Good to Me",
+          "artist": "Tina Turner",
+          "spotifyUri": "spotify:track:47FgeOsQyPhbwd7ZAyiBJo",
+          "durationSec": 210
+        },
+        {
+          "n": 54,
+          "title": "I Saw the Light",
+          "artist": "Todd Rundgren",
+          "spotifyUri": "spotify:track:0lHZqyRXGbuXGF7Ba4aH4M",
+          "durationSec": 210
+        },
+        {
+          "n": 55,
+          "title": "Between Two Worlds",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:7aSOQIbnPKwq3PE4oYKyjZ",
+          "durationSec": 210
+        },
+        {
+          "n": 56,
+          "title": "Dogs on the Run",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:4YbxoqB6YZlwOTRLC4ml7q",
+          "durationSec": 210
+        },
+        {
+          "n": 57,
+          "title": "Love Is A Long Road",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:4PJEK76V3A1S0XzZJuTWh7",
+          "durationSec": 210
+        },
+        {
+          "n": 58,
+          "title": "The Damage You've Done",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:464jBiFTutMrDujJTKYGiY",
+          "durationSec": 210
+        },
+        {
+          "n": 59,
+          "title": "The Wild One, Forever",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:6I3JRwx6jAF3wozmy6uiYW",
+          "durationSec": 210
+        },
+        {
+          "n": 60,
+          "title": "Wildflowers",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:2Pr1nZpt8A8WP7QYpyq6L3",
+          "durationSec": 210
+        },
+        {
+          "n": 61,
+          "title": "You Wreck Me",
+          "artist": "Tom Petty",
+          "spotifyUri": "spotify:track:0YkbYk24ODhuewb79zZZzM",
+          "durationSec": 210
+        },
+        {
+          "n": 62,
+          "title": "Georgy Porgy",
+          "artist": "Toto",
+          "spotifyUri": "spotify:track:5jQcJ2st6yHWhUBjoDoZPH",
+          "durationSec": 210
+        },
+        {
+          "n": 63,
+          "title": "The Unforgettable Fire",
+          "artist": "U2",
+          "spotifyUri": "spotify:track:4MuVgJIxvnMjRHbiUSD9Js",
+          "durationSec": 210
+        },
+        {
+          "n": 64,
+          "title": "Panama",
+          "artist": "Van Halen",
+          "spotifyUri": "spotify:track:05RgAMGypEvqhNs5hPCbMS",
+          "durationSec": 210
+        },
+        {
+          "n": 65,
+          "title": "Cherry Pie",
+          "artist": "Warrant",
+          "spotifyUri": "spotify:track:7LygtNjQ65PSdzVjUnHXQb",
+          "durationSec": 210
+        },
+        {
+          "n": 66,
+          "title": "Lawyers, Guns and Money",
+          "artist": "Warren Zevon",
+          "spotifyUri": "spotify:track:64dHj8ZxaI2Wj0brEehVMN",
+          "durationSec": 210
+        },
+        {
+          "n": 67,
+          "title": "Give Me All Your Love",
+          "artist": "Whitesnake",
+          "spotifyUri": "spotify:track:2oBLGA6eRLM9SXHZAknnvR",
+          "durationSec": 210
+        },
+        {
+          "n": 68,
+          "title": "Bargain",
+          "artist": "The Who",
+          "spotifyUri": "spotify:track:4Vtl42qX97JBj68TKifBHR",
+          "durationSec": 210
+        },
+        {
+          "n": 69,
+          "title": "Rhythm of Love",
+          "artist": "Yes",
+          "spotifyUri": "spotify:track:7Jgz1CgFVfBmtYJ1lc0UXa",
+          "durationSec": 210
+        },
+        {
+          "n": 70,
+          "title": "Got Me Under Pressure",
+          "artist": "ZZ Top",
+          "spotifyUri": "spotify:track:7lz578ML4nWrDL3uOLyQoR",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "emotion_98_3",
+      "name": "Emotion 98.3",
+      "frequencyMhz": 98.3,
+      "frequency": "98.3 FM",
+      "genre": "Soft Rock e Baladas",
+      "playlistUrl": "https://open.spotify.com/playlist/2IwrQ8J6j2qDVXfW7szNJu",
+      "accentPrimary": "#FF5F6D",
+      "accentSecondary": "#F5E6C8",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "How Long",
+          "artist": "Ace",
+          "spotifyUri": "spotify:track:6Wgst4P9SOnc6WGLtfTb1z",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "All Out of Love",
+          "artist": "Air Supply",
+          "spotifyUri": "spotify:track:3bbqxv8GN3RhaPnrWxFbmP",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "The Way It Is",
+          "artist": "Bruce Hornsby And The Range",
+          "spotifyUri": "spotify:track:6V50MyHPGhEmwYu0Wdyf0t",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "But I Think It's A Dream",
+          "artist": "Captain & Tennille",
+          "spotifyUri": "spotify:track:6mM4FYEtBWaosh60vaJTgh",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Coming Around Again",
+          "artist": "Carly Simon",
+          "spotifyUri": "spotify:track:4YVjOnSTkv0ZVdgI6sS7Wb",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Drive",
+          "artist": "The Cars",
+          "spotifyUri": "spotify:track:3wfujdbamR3Z46F4xav7LM",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "The Flame",
+          "artist": "Cheap Trick",
+          "spotifyUri": "spotify:track:528CAH5pTLq86oZ52fHifA",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Hard to Say I'm Sorry / Get Away",
+          "artist": "Chicago",
+          "spotifyUri": "spotify:track:07TnWCHrFkvF61GzJuLVt0",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Lie To Me",
+          "artist": "Chris Isaak",
+          "spotifyUri": "spotify:track:2o3eZ4Y0PbtaYgpzIDQWL2",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Fool (If You Think It's Over)",
+          "artist": "Chris Rea",
+          "spotifyUri": "spotify:track:0UHiH4dy1hXULYl8CgNxRV",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Devil Woman",
+          "artist": "Cliff Richard",
+          "spotifyUri": "spotify:track:2oRn0QuaWQ1hragGQ7XZ9s",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Love Bites",
+          "artist": "Def Leppard",
+          "spotifyUri": "spotify:track:4qWizh4UB8BuSypZ3T1zAz",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "It Keeps You Runnin'",
+          "artist": "The Doobie Brothers",
+          "spotifyUri": "spotify:track:5wFdcY9O6cEn1PL6V3AEmu",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "The Captain of Her Heart",
+          "artist": "Double",
+          "spotifyUri": "spotify:track:5EwltLwI9hRLyiTUAjMsQ6",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "When You're in Love With a Beautiful Woman",
+          "artist": "Dr. Hook",
+          "spotifyUri": "spotify:track:1UiKUFbCfgbVjwY8W657Pv",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "I Guess That's Why They Call It The Blues",
+          "artist": "Elton John",
+          "spotifyUri": "spotify:track:23l1kVpqMVREiwU1YAlcr4",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "All By Myself",
+          "artist": "Eric Carmen",
+          "spotifyUri": "spotify:track:0AQqrtK1pULuwZUXhwaaDz",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Kiss You All Over",
+          "artist": "Exile",
+          "spotifyUri": "spotify:track:3FGcQkWQlkeB82RdZwlw8V",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Dream Weaver",
+          "artist": "Gary Wright",
+          "spotifyUri": "spotify:track:74DrA5fFoGSy4xgkZarZtP",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Tonight, Tonight, Tonight",
+          "artist": "Genesis",
+          "spotifyUri": "spotify:track:3qmYlsTbC9CD9SGoVmaEDa",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Father Figure",
+          "artist": "George Michael",
+          "spotifyUri": "spotify:track:6eL7t6s1AL4l982wfAU8pv",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Alone",
+          "artist": "Heart",
+          "spotifyUri": "spotify:track:54b8qPFqYqIndfdxiLApea",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Angel Of The Morning",
+          "artist": "Juice Newton",
+          "spotifyUri": "spotify:track:6NVB6W7G3svCKe5zB7kY8q",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Trouble",
+          "artist": "Lindsey Buckingham",
+          "spotifyUri": "spotify:track:04ijIUVdT4Qy1SBWFUPROY",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "On My Own",
+          "artist": "Patti Labelle, Michael McDonald",
+          "spotifyUri": "spotify:track:5HrVgmO1govSOrPUehW1VV",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Against All Odds (Take a Look at Me Now)",
+          "artist": "Phil Collins",
+          "spotifyUri": "spotify:track:63CHa6rmamv9OsehkRD8oz",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "In the Air Tonight",
+          "artist": "Phil Collins",
+          "spotifyUri": "spotify:track:18AXbzPzBS8Y3AkgSxzJPb",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "In The Mood",
+          "artist": "Robert Plant",
+          "spotifyUri": "spotify:track:1fOrdq5lDitklPno27DeHV",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Stranger In My House",
+          "artist": "Ronnie Milsap",
+          "spotifyUri": "spotify:track:3byhGb1jyYOj8uNhA1UXoO",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Listen to Your Heart",
+          "artist": "Roxette",
+          "spotifyUri": "spotify:track:1WrwmNLeltkG6BuXv2DEWS",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Voices",
+          "artist": "Russ Ballard",
+          "spotifyUri": "spotify:track:1E6caAhjKnBEGcO4tgoVJ0",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Overnite",
+          "artist": "Scritti Politti",
+          "spotifyUri": "spotify:track:5G9Vy0SF7a0sBYMRFM6lWN",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Stop Draggin' My Heart Around",
+          "artist": "Stevie Nicks, Tom Petty and the Heartbreakers",
+          "spotifyUri": "spotify:track:66LhCsc06aTa2Ig7iYPDSP",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "No Regrets",
+          "artist": "The Walker Brothers",
+          "spotifyUri": "spotify:track:6hzqAmGSQv3Sb5tY0WB8RA",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Baby, I Love Your Way / Freebird",
+          "artist": "Will to Power",
+          "spotifyUri": "spotify:track:0kzSooCGpuphLwn8iTuO9h",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "vice_city_fm",
+      "name": "Vice City FM",
+      "frequencyMhz": 99.1,
+      "frequency": "99.1 FM",
+      "genre": "Synth-Pop Anos 80",
+      "playlistUrl": "https://open.spotify.com/playlist/1jCjKe9BoBiqWSPQDzVmIS",
+      "accentPrimary": "#00D1D1",
+      "accentSecondary": "#FF6B4A",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Wishing (If I Had a Photograph of You)",
+          "artist": "A Flock Of Seagulls",
+          "spotifyUri": "spotify:track:4X1FfE52FxAT83kiKdWkM2",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Vanity Kills",
+          "artist": "ABC",
+          "spotifyUri": "spotify:track:2tmRUfuG9GtXgvCfr30PoT",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Fake",
+          "artist": "Alexander O'Neal",
+          "spotifyUri": "spotify:track:3wN45r0Lz73AQcuvY2pdVe",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Imagination",
+          "artist": "Belouis Some",
+          "spotifyUri": "spotify:track:0DJFfzpoWz0wiaBzqcSeuh",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "E = MC2",
+          "artist": "Big Audio Dynamite",
+          "spotifyUri": "spotify:track:52WaKEZpbiD6aBkmENlj6x",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Flesh For Fantasy",
+          "artist": "Billy Idol",
+          "spotifyUri": "spotify:track:5NJvgtVjLTTogjFcrOIZYN",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Loverboy",
+          "artist": "Billy Ocean",
+          "spotifyUri": "spotify:track:1rG2EZw9GJuBPleLhS64sn",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Don't Tell Me",
+          "artist": "Blancmange",
+          "spotifyUri": "spotify:track:493NNPBvpP6cj5r0VBqcL4",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Kiss and Tell",
+          "artist": "Bryan Ferry",
+          "spotifyUri": "spotify:track:0QKMpeUWAGPg8165wmah1T",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "You Might Think",
+          "artist": "The Cars",
+          "spotifyUri": "spotify:track:35wVRTJlUu2kDkqXFegOKt",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Searching",
+          "artist": "Change",
+          "spotifyUri": "spotify:track:3vE6VYTG7LytVOvVTc3PBb",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Working With Fire And Steel",
+          "artist": "China Crisis",
+          "spotifyUri": "spotify:track:60utA6KOYHGIA0vh4a9ZJg",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Miss Me Blind",
+          "artist": "Culture Club",
+          "spotifyUri": "spotify:track:5FlOKGuMdqPgssO4L2wG6O",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Just Like Heaven",
+          "artist": "The Cure",
+          "spotifyUri": "spotify:track:4NnWuGQujzWUEg0uZokO5M",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Name and Number",
+          "artist": "Curiosity Killed The Cat",
+          "spotifyUri": "spotify:track:1EagX1pX5Qr8d2opqU6YU7",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Crime Pays",
+          "artist": "Daryl Hall & John Oates",
+          "spotifyUri": "spotify:track:3SiI3HCdPdTsv7Nj5yRDji",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "People Are People",
+          "artist": "Depeche Mode",
+          "spotifyUri": "spotify:track:4WoKuMjwJXuy9IqX6AH5JE",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "She Works Hard For The Money",
+          "artist": "Donna Summer",
+          "spotifyUri": "spotify:track:3FlOciKDqFlTMPeC7t92Qy",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "State of Independence",
+          "artist": "Donna Summer",
+          "spotifyUri": "spotify:track:3mZ6PVxWBhCycZxeEJQDNs",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Lips Like Sugar",
+          "artist": "Echo & the Bunnymen",
+          "spotifyUri": "spotify:track:5uyK1WM8qe14n70kvh3IUM",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Kiss The Bride",
+          "artist": "Elton John",
+          "spotifyUri": "spotify:track:5xQkkHYbgJ2VegCrRUCvcS",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Sometimes",
+          "artist": "Erasure",
+          "spotifyUri": "spotify:track:2LfKXUhCgifRFSvOObnN6v",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "A Good Heart",
+          "artist": "Feargal Sharkey",
+          "spotifyUri": "spotify:track:4umQbcdBF3YVsNBvvnFLiX",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Good Thing",
+          "artist": "Fine Young Cannibals",
+          "spotifyUri": "spotify:track:6lRkdG1HurVS72F9GoBeWJ",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Passion",
+          "artist": "The Flirts",
+          "spotifyUri": "spotify:track:4PKvKkQ9nnU8BVcTqve2WB",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Precious Little Diamond",
+          "artist": "Fox The Fox",
+          "spotifyUri": "spotify:track:4lflz2Y0hbssQCx1DOWyxh",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Land Of Confusion",
+          "artist": "Genesis",
+          "spotifyUri": "spotify:track:1pykBtYMrfffioNp0RfZlu",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Things Can Only Get Better",
+          "artist": "Howard Jones",
+          "spotifyUri": "spotify:track:1Lm5JXlRt90S8dzk1ZqzmA",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "What's On Your Mind (Pure Energy)",
+          "artist": "Information Society",
+          "spotifyUri": "spotify:track:2GBWPAsIXtC7NwULhUoHRf",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Who Found Who",
+          "artist": "Jellybean ft. Elisa Fiorillo",
+          "spotifyUri": "spotify:track:1SfBVYumXISXVkntXxcbtv",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "We Don't Have To Take Our Clothes Off",
+          "artist": "Jermaine Stewart",
+          "spotifyUri": "spotify:track:7o9KG7iQY8KACz7PZXYpyv",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Steppin' Out",
+          "artist": "Joe Jackson",
+          "spotifyUri": "spotify:track:0tBTnrMcc91qKP9dHqhsS7",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Shattered Dreams",
+          "artist": "Johnny Hates Jazz",
+          "spotifyUri": "spotify:track:03Y9Gez0KGG8zYY3KWIqdk",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Another Life",
+          "artist": "Kano",
+          "spotifyUri": "spotify:track:7ljCQ6dcWEfRuFHHxs1OCQ",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "I'm Alright",
+          "artist": "Kenny Loggins",
+          "spotifyUri": "spotify:track:1UveyJanND5TdsO87bI32l",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Bakerman",
+          "artist": "Laid Back",
+          "spotifyUri": "spotify:track:6AxqU1NcIvnBC3W62TSk3n",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "White Horse",
+          "artist": "Laid Back",
+          "spotifyUri": "spotify:track:3FeQweSLSbVkLcPDZuTiGX",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "All Night Long (All Night)",
+          "artist": "Lionel Richie",
+          "spotifyUri": "spotify:track:1DxT6f6mH7kLriOUWbujup",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "Dancing On The Ceiling",
+          "artist": "Lionel Richie",
+          "spotifyUri": "spotify:track:0snPJPxkk0MbTc0xeUvAPt",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "Blow the House Down",
+          "artist": "Living In A Box",
+          "spotifyUri": "spotify:track:32gUZ2KVkmL7rae8z0AeoL",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "Break My Stride",
+          "artist": "Matthew Wilder",
+          "spotifyUri": "spotify:track:1mCsF9Tw4AkIZOjvZbZZdT",
+          "durationSec": 210
+        },
+        {
+          "n": 42,
+          "title": "Dr. Beat",
+          "artist": "Miami Sound Machine",
+          "spotifyUri": "spotify:track:0qmNhKL1zNSJcE19XXXT5q",
+          "durationSec": 210
+        },
+        {
+          "n": 43,
+          "title": "Words",
+          "artist": "Missing Persons",
+          "spotifyUri": "spotify:track:2S3flt2KfOpG7JNmtteAAZ",
+          "durationSec": 210
+        },
+        {
+          "n": 44,
+          "title": "Suddenly Last Summer",
+          "artist": "The Motels",
+          "spotifyUri": "spotify:track:08pnzLwZrh8lernK2aRaGz",
+          "durationSec": 210
+        },
+        {
+          "n": 45,
+          "title": "When The Lights Go Out",
+          "artist": "Naked Eyes",
+          "spotifyUri": "spotify:track:6fyj12D82DuD0U7tVUMujZ",
+          "durationSec": 210
+        },
+        {
+          "n": 46,
+          "title": "Thieves Like Us",
+          "artist": "New Order",
+          "spotifyUri": "spotify:track:0kQTkXqjtWSPCM2D14cGq3",
+          "durationSec": 210
+        },
+        {
+          "n": 47,
+          "title": "If You Leave",
+          "artist": "Orchestral Manoeuvres in the Dark",
+          "spotifyUri": "spotify:track:05oFyvdztPdpwSwpoclD4c",
+          "durationSec": 210
+        },
+        {
+          "n": 48,
+          "title": "Hot Together",
+          "artist": "The Pointer Sisters",
+          "spotifyUri": "spotify:track:2KWhl75cqqKWEqTIHv1Zsd",
+          "durationSec": 210
+        },
+        {
+          "n": 49,
+          "title": "Neutron Dance",
+          "artist": "The Pointer Sisters",
+          "spotifyUri": "spotify:track:3Uyxe1fbF4zWSEwy38qgMw",
+          "durationSec": 210
+        },
+        {
+          "n": 50,
+          "title": "Walking On The Moon",
+          "artist": "The Police",
+          "spotifyUri": "spotify:track:62uLNJgVZaFiEiKV4LpoYJ",
+          "durationSec": 210
+        },
+        {
+          "n": 51,
+          "title": "Cars and Girls",
+          "artist": "Prefab Sprout",
+          "spotifyUri": "spotify:track:755cKP6z9tywIgQpAc3cVV",
+          "durationSec": 210
+        },
+        {
+          "n": 52,
+          "title": "Duel (Bittersweet) The Third Side Face To Face",
+          "artist": "Propaganda",
+          "spotifyUri": "spotify:track:0MRR6fRfEUBoL7vZmq3sKy",
+          "durationSec": 210
+        },
+        {
+          "n": 53,
+          "title": "Heartbeat",
+          "artist": "Red 7",
+          "spotifyUri": "spotify:track:4N8ceA4xD1j0W9hhQibxW7",
+          "durationSec": 210
+        },
+        {
+          "n": 54,
+          "title": "I Didn't Mean To Turn You On",
+          "artist": "Robert Palmer",
+          "spotifyUri": "spotify:track:4JF9MKFo5i85o5ap1JHKYE",
+          "durationSec": 210
+        },
+        {
+          "n": 55,
+          "title": "Infatuation",
+          "artist": "Rod Stewart",
+          "spotifyUri": "spotify:track:3ONQHqfJFlOqD5k0hQNmhH",
+          "durationSec": 210
+        },
+        {
+          "n": 56,
+          "title": "Alive and Kicking",
+          "artist": "Simple Minds",
+          "spotifyUri": "spotify:track:471SXWs7Ko4d2rkKOk7oPF",
+          "durationSec": 210
+        },
+        {
+          "n": 57,
+          "title": "Love Song",
+          "artist": "Simple Minds",
+          "spotifyUri": "spotify:track:7mLatcwUn8BLmVrgfFnzqC",
+          "durationSec": 210
+        },
+        {
+          "n": 58,
+          "title": "Money's Too Tight (To Mention)",
+          "artist": "Simply Red",
+          "spotifyUri": "spotify:track:2u9MJ3AMjrKeVGEAntelyM",
+          "durationSec": 210
+        },
+        {
+          "n": 59,
+          "title": "Lucretia My Reflection",
+          "artist": "The Sisters Of Mercy",
+          "spotifyUri": "spotify:track:1FyfPd5AMMjrorTdu3wASG",
+          "durationSec": 210
+        },
+        {
+          "n": 60,
+          "title": "Winners",
+          "artist": "Stanley Clarke & George Duke",
+          "spotifyUri": "spotify:track:5CZkW5l6D62fd5If9UeMXJ",
+          "durationSec": 210
+        },
+        {
+          "n": 61,
+          "title": "Valerie",
+          "artist": "Steve Winwood",
+          "spotifyUri": "spotify:track:3aAuIvgJGdp4wWd60riWfB",
+          "durationSec": 210
+        },
+        {
+          "n": 62,
+          "title": "Wild Heart",
+          "artist": "Stevie Nicks",
+          "spotifyUri": "spotify:track:0gzI0zfUaoXFVNTUNQE9ad",
+          "durationSec": 210
+        },
+        {
+          "n": 63,
+          "title": "If You Love Somebody Set Them Free",
+          "artist": "Sting",
+          "spotifyUri": "spotify:track:5Xhqe9xu6bKRSqLj1mS1SB",
+          "durationSec": 210
+        },
+        {
+          "n": 64,
+          "title": "Talk Talk",
+          "artist": "Talk Talk",
+          "spotifyUri": "spotify:track:6Vipnok4Hf5xpH6eJaxvr0",
+          "durationSec": 210
+        },
+        {
+          "n": 65,
+          "title": "Head Over Heels",
+          "artist": "Tears For Fears",
+          "spotifyUri": "spotify:track:0aF9m87P8Tja3NUMv4DfHt",
+          "durationSec": 210
+        },
+        {
+          "n": 66,
+          "title": "This Is the Day",
+          "artist": "The The",
+          "spotifyUri": "spotify:track:3FjYAj4hg5KiXpVAMjpLKq",
+          "durationSec": 210
+        },
+        {
+          "n": 67,
+          "title": "Love On Your Side",
+          "artist": "The Thompson Twins",
+          "spotifyUri": "spotify:track:1Yk0arUsBimJ6IKpwa3IZ0",
+          "durationSec": 210
+        },
+        {
+          "n": 68,
+          "title": "Steamy Windows",
+          "artist": "Tina Turner",
+          "spotifyUri": "spotify:track:3dYmruq1HiKJeOQ8h1OEfz",
+          "durationSec": 210
+        },
+        {
+          "n": 69,
+          "title": "We Don't Need Another Hero (Thunderdome)",
+          "artist": "Tina Turner",
+          "spotifyUri": "spotify:track:1qyJ6XpMHdsJD8pkiA7Qww",
+          "durationSec": 210
+        },
+        {
+          "n": 70,
+          "title": "Everybody Have Fun Tonight",
+          "artist": "Wang Chung",
+          "spotifyUri": "spotify:track:6qBSGvyUzqNQv8XtnzCr9n",
+          "durationSec": 210
+        },
+        {
+          "n": 71,
+          "title": "Bridge To Your Heart",
+          "artist": "Wax",
+          "spotifyUri": "spotify:track:6RRFlzzIBupwqXQEbmPft6",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "radio_on_u",
+      "name": "Radio On-U",
+      "frequencyMhz": 99.9,
+      "frequency": "99.9 FM",
+      "genre": "Dub e Reggae Raiz",
+      "playlistUrl": "https://open.spotify.com/playlist/7sUkwsnvSF7nBgCvf5n2ct",
+      "accentPrimary": "#16A34A",
+      "accentSecondary": "#EAB308",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Dub Inspector",
+          "artist": "Adrian Sherwood",
+          "spotifyUri": "spotify:track:5AIKPghuzPKGMLSY2L8xle",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Jah Jah Dub The Conqueror",
+          "artist": "The Aggrovators, Linval Thompson, Bunny Lee & Prince Fatty",
+          "spotifyUri": "spotify:track:7FWPQrvAtWPf29XE5m78Wa",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Ras Menilik Congo – Harp",
+          "artist": "Augustus Pablo",
+          "spotifyUri": "spotify:track:337cVLV2zbwqI74npnzmMj",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "I'm So Sorry",
+          "artist": "Carroll Thompson",
+          "spotifyUri": "spotify:track:6aeH5GJQ3gu9sgzhlLXm4M",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Frontline Dub",
+          "artist": "Creation Rebel",
+          "spotifyUri": "spotify:track:2rvDU7Suf9ADcDPsqNd2LW",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Big Ship",
+          "artist": "Freddie McGregor",
+          "spotifyUri": "spotify:track:6HpjJaxJki9ubKp4aXow8b",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Mr. Cop",
+          "artist": "Gregory Isaacs",
+          "spotifyUri": "spotify:track:4bAhw5gpg1G2zVbfFngEiV",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Skylarking",
+          "artist": "Horace Andy",
+          "spotifyUri": "spotify:track:0hT20x4GzKmmMRPJmN1FKT",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Silly Games",
+          "artist": "Janet Kay",
+          "spotifyUri": "spotify:track:0guF2R9laiv7Q2v8UDA1xZ",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "I Am in Love",
+          "artist": "Jennifer Lara",
+          "spotifyUri": "spotify:track:3ihUEHni4ACzTLQL9mUgJL",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Everything I Own",
+          "artist": "Ken Boothe",
+          "spotifyUri": "spotify:track:3yGdLMObhf3IbmzfLohAAh",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Under Me Sleng Teng Version",
+          "artist": "King Jammy",
+          "spotifyUri": "spotify:track:3rVJlhj01oQaENK8ChcMiH",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Black Panta",
+          "artist": "Lee Perry & The Upsetters",
+          "spotifyUri": "spotify:track:6VFDjkFPpdraFPiCBTTBS5",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Caught You in a Lie",
+          "artist": "Louisa Mark",
+          "spotifyUri": "spotify:track:44EIYyIQdBgMQZFg3zaIzX",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Ragnampaiza Version",
+          "artist": "The Revolutionaries",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Hurt So Good",
+          "artist": "Susan Cadogan",
+          "spotifyUri": "spotify:track:5zFwjMfTQaFKo5iYHDCTQO",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "radio_la_ola",
+      "name": "Radio La Ola",
+      "frequencyMhz": 100.7,
+      "frequency": "100.7 FM",
+      "genre": "Salsa e Merengue",
+      "playlistUrl": "https://open.spotify.com/playlist/3Qa2i4jpfKXFAe7IT0zWNX",
+      "accentPrimary": "#06B6D4",
+      "accentSecondary": "#FF6B4A",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Que Viva Chango",
+          "artist": "Albita Rodríguez & Willy Chirino",
+          "spotifyUri": "spotify:track:0YP93THuleQuYZdSCdkFtC",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Sopa de Caracol (Original Caribe Mix)",
+          "artist": "Banda Blanca",
+          "spotifyUri": "spotify:track:6snQUV9V5XHaLL1S0KoxlJ",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Que Bueno Baila Usted",
+          "artist": "Benny Moré",
+          "spotifyUri": "spotify:track:3csPZ26Wj6sHQIuDrIJGdc",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Descarga Cubana",
+          "artist": "Cachao",
+          "spotifyUri": "spotify:track:60SAGa0P2rJOVANLRyCnHp",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Bemba Colorá",
+          "artist": "Celia Cruz",
+          "spotifyUri": "spotify:track:6Accdr7Gaply5Ottq7ZmKV",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Besito de coco",
+          "artist": "Celia Cruz, Justo Betancourt, Johnny Pacheco & Papo Lucca",
+          "spotifyUri": "spotify:track:0dk38kFCydem9YA2NP1RPO",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "La Hija De Lola",
+          "artist": "Charlie Palmieri",
+          "spotifyUri": "spotify:track:5xS8g8E2mPuIjCbxQj2Yx4",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Anacaona",
+          "artist": "Cheo Feliciano",
+          "spotifyUri": "spotify:track:2YK6aZ2iZtzhSl3v2AelIJ",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Brujeria",
+          "artist": "El Gran Combo de Puerto Rico",
+          "spotifyUri": "spotify:track:0k1hbeZodoEw34FAdbh8xM",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "No Hay Cama Pa' Tanta Gente",
+          "artist": "El Gran Combo de Puerto Rico",
+          "spotifyUri": "spotify:track:6InAsgddPjAcuF7mSHDT8K",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Tú Con Él",
+          "artist": "Frankie Ruiz",
+          "spotifyUri": "spotify:track:4SQQXTfDQQzqMYt9Ems7A1",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Mi Tierra",
+          "artist": "Gloria Estefan",
+          "spotifyUri": "spotify:track:41LiGcvaTkXHyPjfsxKvWv",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Kuku-Cha Ku-Cha",
+          "artist": "Hansel y Raúl",
+          "spotifyUri": "spotify:track:71oR8xwmeAMHhUejaBgO9d",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Periódico de Ayer",
+          "artist": "Héctor Lavoe",
+          "spotifyUri": "spotify:track:0qoQy26r8DWxTH5XWAmnc8",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Rebelión (No Le Pegue a la Negra)",
+          "artist": "Joe Arroyo y La Verdad",
+          "spotifyUri": "spotify:track:3v32VtMTRZbIQJUFsQpeJD",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Pavo Real",
+          "artist": "José Luis Rodríguez",
+          "spotifyUri": "spotify:track:1IQFvg4IgKwfU9u9tnlF9F",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "El Tigueron",
+          "artist": "Jossie Esteban & La Patrulla 15",
+          "spotifyUri": "spotify:track:0Ksx9woWvIjFcziPYZ4HUx",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "La Cartera",
+          "artist": "Orquesta Harlow, Larry Harlow, Junior Gonzalez",
+          "spotifyUri": "spotify:track:1mpKcP8f2gQrInkh2FLb1N",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Llorarás",
+          "artist": "Oscar D'León",
+          "spotifyUri": "spotify:track:6QJ1F9DrlsRSmKDcdVS0Oy",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Catalina la O",
+          "artist": "Pete “El Conde” Rodríguez",
+          "spotifyUri": "spotify:track:5Rhiq6p1Eddnr70X0ICMb4",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Caballo Viejo",
+          "artist": "Roberto Torres",
+          "spotifyUri": "spotify:track:1anvIYY3hAtLL72lJA5z44",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Ligia Elena",
+          "artist": "Rubén Blades, Willie Colón",
+          "spotifyUri": "spotify:track:38UKG3bIB4gT3EzQqE3eEm",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Abusadora",
+          "artist": "Wilfrido Vargas",
+          "spotifyUri": "spotify:track:5mCvkhkAvwNnUsIt2PN9Al",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Pedro Navaja",
+          "artist": "Willie Colón, Rubén Blades",
+          "spotifyUri": "spotify:track:7aKs8kWKKau0SDgaeyZMAX",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Soy Guajiro",
+          "artist": "Willy Chirino",
+          "spotifyUri": "spotify:track:0dgsulvzd61MWCBNVjJcdR",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "flash_fm",
+      "name": "Flash FM",
+      "frequencyMhz": 101.5,
+      "frequency": "101.5 FM",
+      "genre": "Pop e Dance-Pop",
+      "playlistUrl": "https://open.spotify.com/playlist/3J1n6fbbYtCROOeZmGDSJD",
+      "accentPrimary": "#FF4B3E",
+      "accentSecondary": "#FFD166",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Fame is a Gun",
+          "artist": "Addison Rae",
+          "spotifyUri": "spotify:track:7B3BwNecBhKvNwSMOOl7Gk",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Mine O' Mine",
+          "artist": "Aluna, Jayda G",
+          "spotifyUri": "spotify:track:5ZPqHW450bjKLNqSBT9YlA",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Break Free",
+          "artist": "Ariana Grande, Zedd",
+          "spotifyUri": "spotify:track:12KUFSHFgT0XCoiSlvdQi4",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "LUNCH",
+          "artist": "Billie Eilish",
+          "spotifyUri": "spotify:track:629DixmZGHc7ILtEntuiWE",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "No Rain, No Flowers",
+          "artist": "The Black Keys",
+          "spotifyUri": "spotify:track:4ns4t9csFyWBMjyHAzwLl0",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Shine",
+          "artist": "Booty Luv",
+          "spotifyUri": "spotify:track:30OWXDnm9WBsvmJdsGpw9O",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Prove It To You",
+          "artist": "Brittany Howard",
+          "spotifyUri": "spotify:track:0w9eE1YhhHG4pTGK2eaWhs",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Sexy Magic",
+          "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne de Crécy",
+          "spotifyUri": "spotify:track:62hqNk13CuFLOpCw1cPMAF",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Feels",
+          "artist": "Calvin Harris, Pharrell Williams, Katy Perry, Big Sean",
+          "spotifyUri": "spotify:track:5bcTCxgc7xVfSaMV3RuVke",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Cola",
+          "artist": "CamelPhat, Elderbrook",
+          "spotifyUri": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Sweet Like Candy",
+          "artist": "Camila Cabello",
+          "spotifyUri": "spotify:track:1QusS0DZ2KK8ukxsAoFZPK",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Run Away With Me",
+          "artist": "Carly Rae Jepsen",
+          "spotifyUri": "spotify:track:3rLLDjCJ9JllYvwUKfd3vW",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "HOT TO GO!",
+          "artist": "Chappell Roan",
+          "spotifyUri": "spotify:track:4xdBrk0nFZaP54vvZj0yx7",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Good Ones",
+          "artist": "Charli xcx",
+          "spotifyUri": "spotify:track:2grSOc6HNTXQQXNoRKt9UM",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "oyster",
+          "artist": "chloe moriondo",
+          "spotifyUri": "spotify:track:1oK8MgS9QKWFLC8VpZ15UB",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Love Sex Magic",
+          "artist": "Ciara, Justin Timberlake",
+          "spotifyUri": "spotify:track:1BIENruTnjKdB7HD2YIlRr",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Adventure of a Lifetime",
+          "artist": "Coldplay",
+          "spotifyUri": "spotify:track:69uxyAqqPIsUyTO8txoP2M",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Around The World",
+          "artist": "Daft Punk",
+          "spotifyUri": "spotify:track:1pKYYY0dkg23sQQXi0Q5zN",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Jaded",
+          "artist": "Disclosure",
+          "spotifyUri": "spotify:track:6c4T1Dz9hwK5xat7eh3g8o",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Persuasive",
+          "artist": "Doechii, SZA",
+          "spotifyUri": "spotify:track:67v2UHujFruxWrDmjPYxD6",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Hold On, We're Going Home",
+          "artist": "Drake, Majid Jordan",
+          "spotifyUri": "spotify:track:6jdOi5U5LBzQrc4c1VT983",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Go Easy",
+          "artist": "Dua Lipa",
+          "spotifyUri": "spotify:track:3SLoSFMLOb9jcMsdgyQnOJ",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Houdini",
+          "artist": "Dua Lipa",
+          "spotifyUri": "spotify:track:6D8y7Bck8h11byRY88Pt2z",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Cool Kids",
+          "artist": "Echosmith",
+          "spotifyUri": "spotify:track:13P5rwmk2EsoFRIz9UCeh9",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Be Her",
+          "artist": "Ella Langley",
+          "spotifyUri": "spotify:track:05CjWFAcAlY6O9po6Qwakk",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Pumped Up Kicks",
+          "artist": "Foster the People",
+          "spotifyUri": "spotify:track:7w87IxuO7BDcJ3YUqCyMTT",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Lost",
+          "artist": "Frank Ocean",
+          "spotifyUri": "spotify:track:3GZD6HmiNUhxXYf8Gch723",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Only Happy When It Rains",
+          "artist": "Garbage",
+          "spotifyUri": "spotify:track:3Oma5sqEUJ2VWvvAR2RIko",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Fastlove, Pt. 1",
+          "artist": "George Michael",
+          "spotifyUri": "spotify:track:6SaeXxdt0Id6ZzmX0ZGTQK",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Strict Machine",
+          "artist": "Goldfrapp",
+          "spotifyUri": "spotify:track:1SyOjtLqqqk2AVLZnRI3bk",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "DARE",
+          "artist": "Gorillaz, Shaun Ryder, Roses Gabor",
+          "spotifyUri": "spotify:track:4Hff1IjRbLGeLgFgxvHflk",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "What You Waiting For?",
+          "artist": "Gwen Stefani",
+          "spotifyUri": "spotify:track:0ny5zITdmyNwyTPVzRGscU",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Rich Girl",
+          "artist": "Gwen Stefani, Eve",
+          "spotifyUri": "spotify:track:2oxtQ84p1j5GmyzmD50Lq0",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Power Trip",
+          "artist": "JENNIE",
+          "spotifyUri": "spotify:track:66owIEhGwAjAi2yPmwa2dU",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Crush",
+          "artist": "Jennifer Paige",
+          "spotifyUri": "spotify:track:6wAV49hRfOiCTHztORMy8Y",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Wild Ones",
+          "artist": "Jessie Murph, Jelly Roll",
+          "spotifyUri": "spotify:track:2kE2HFBFkJ0VMw3igxYohz",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "earthquake",
+          "artist": "JISOO",
+          "spotifyUri": "spotify:track:10zywlg5b0gQOC3q1A7ADx",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "DVNO",
+          "artist": "Justice",
+          "spotifyUri": "spotify:track:7pdDBqpilpdW7c40DpFMW9",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "Friends",
+          "artist": "Justin Bieber, BloodPop®",
+          "spotifyUri": "spotify:track:7iNIg7XDEaYECfWD5dJ9Va",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "Gabriela",
+          "artist": "KATSEYE",
+          "spotifyUri": "spotify:track:1xOqGUkyxGQRdCvGpvWKmL",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "Tenderoni",
+          "artist": "Kele",
+          "spotifyUri": "spotify:track:1to3moXp5tIZOpYaxOxiV9",
+          "durationSec": 210
+        },
+        {
+          "n": 42,
+          "title": "Motivation",
+          "artist": "Kelly Rowland, Lil Wayne",
+          "spotifyUri": "spotify:track:6rbhWExtuchhpLC5fHnB8n",
+          "durationSec": 210
+        },
+        {
+          "n": 43,
+          "title": "Mr. Cool",
+          "artist": "Kenya Grace",
+          "spotifyUri": "spotify:track:5vRvTccr05SrSnqVvNAmVX",
+          "durationSec": 210
+        },
+        {
+          "n": 44,
+          "title": "Turn Me On",
+          "artist": "Kevin Lyttle",
+          "spotifyUri": "spotify:track:0RmXtDH1cBMGImRrmn5xL6",
+          "durationSec": 210
+        },
+        {
+          "n": 45,
+          "title": "Spinning Around",
+          "artist": "Kylie Minogue",
+          "spotifyUri": "spotify:track:2G9ys1ZXI98XAn7SMzPt9q",
+          "durationSec": 210
+        },
+        {
+          "n": 46,
+          "title": "Bulletproof",
+          "artist": "La Roux",
+          "spotifyUri": "spotify:track:3kMrazSvILsgcwtidZd1Qd",
+          "durationSec": 210
+        },
+        {
+          "n": 47,
+          "title": "Crazy For You",
+          "artist": "Lana Del Rey",
+          "spotifyUri": "spotify:track:7atOpwxr1aIeRlyGEPNn0C",
+          "durationSec": 210
+        },
+        {
+          "n": 48,
+          "title": "Green Light",
+          "artist": "Lorde",
+          "spotifyUri": "spotify:track:6ie2Bw3xLj2JcGowOlcMhb",
+          "durationSec": 210
+        },
+        {
+          "n": 49,
+          "title": "Give Me All Your Luvin'",
+          "artist": "Madonna, Nicki Minaj, M.I.A.",
+          "spotifyUri": "spotify:track:51Q6EFkjizQdcNVbdJUY6d",
+          "durationSec": 210
+        },
+        {
+          "n": 50,
+          "title": "Lean On",
+          "artist": "Major Lazer, DJ Snake, MØ",
+          "spotifyUri": "spotify:track:01aTsQoKoeXofSTvKuunzv",
+          "durationSec": 210
+        },
+        {
+          "n": 51,
+          "title": "Candy",
+          "artist": "Mandy Moore",
+          "spotifyUri": "spotify:track:2YhE6xeWN0R9RVwEOG9lR1",
+          "durationSec": 210
+        },
+        {
+          "n": 52,
+          "title": "Someday",
+          "artist": "Mariah Carey",
+          "spotifyUri": "spotify:track:6TSM5vkz0WzyZsNAKKYDcw",
+          "durationSec": 210
+        },
+        {
+          "n": 53,
+          "title": "Electric Feel",
+          "artist": "MGMT",
+          "spotifyUri": "spotify:track:3FtYbEfBqAlGO46NUDQSAt",
+          "durationSec": 210
+        },
+        {
+          "n": 54,
+          "title": "Forever More",
+          "artist": "Moloko",
+          "spotifyUri": "spotify:track:5up40n9vezjnDSylEPDUTK",
+          "durationSec": 210
+        },
+        {
+          "n": 55,
+          "title": "Last Thing You Need",
+          "artist": "Morgan Wallen",
+          "spotifyUri": "spotify:track:5qGziX9216V8hKJjGg8RtH",
+          "durationSec": 210
+        },
+        {
+          "n": 56,
+          "title": "Unwritten",
+          "artist": "Natasha Bedingfield",
+          "spotifyUri": "spotify:track:3U5JVgI2x4rDyHGObzJfNf",
+          "durationSec": 210
+        },
+        {
+          "n": 57,
+          "title": "Got Your Money",
+          "artist": "Ol' Dirty Bastard, Kelis",
+          "spotifyUri": "spotify:track:6YYd5MLpu45J0uLrMdivF7",
+          "durationSec": 210
+        },
+        {
+          "n": 58,
+          "title": "good 4 u",
+          "artist": "Olivia Rodrigo",
+          "spotifyUri": "spotify:track:4ZtFanR9U6ndgddUvNcjcG",
+          "durationSec": 210
+        },
+        {
+          "n": 59,
+          "title": "1901",
+          "artist": "Phoenix",
+          "spotifyUri": "spotify:track:68hYdj3GepWm2R202KhJT7",
+          "durationSec": 210
+        },
+        {
+          "n": 60,
+          "title": "So Hot",
+          "artist": "Prospa ft. Halsey",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 61,
+          "title": "TRDWFE",
+          "artist": "Rina Sawayama",
+          "spotifyUri": "spotify:track:4XikHdgDDgZT0jDxJXjz9F",
+          "durationSec": 210
+        },
+        {
+          "n": 62,
+          "title": "Show Me Love",
+          "artist": "Robyn",
+          "spotifyUri": "spotify:track:6SluaPiV04KOaRTOIScoff",
+          "durationSec": 210
+        },
+        {
+          "n": 63,
+          "title": "Blow My Mind (CA7RIEL & Paco Amoroso Version)",
+          "artist": "Robyn, CA7RIEL & Paco Amoroso",
+          "spotifyUri": "spotify:track:2Fn0xjZZa6ma1WgwyHM69k",
+          "durationSec": 210
+        },
+        {
+          "n": 64,
+          "title": "All Again",
+          "artist": "Rose Gray",
+          "spotifyUri": "spotify:track:4Fv459S7bhBGbDHJhICbUy",
+          "durationSec": 210
+        },
+        {
+          "n": 65,
+          "title": "People Watching",
+          "artist": "Sam Fender",
+          "spotifyUri": "spotify:track:3ZZyUf7WkhfN1JkQZZ00fI",
+          "durationSec": 210
+        },
+        {
+          "n": 66,
+          "title": "Disparate Youth",
+          "artist": "Santigold",
+          "spotifyUri": "spotify:track:7d23MhPFE9eB3U8DPRirnL",
+          "durationSec": 210
+        },
+        {
+          "n": 67,
+          "title": "Cheap Thrills",
+          "artist": "Sia",
+          "spotifyUri": "spotify:track:27SdWb2rFzO6GWiYDBTD9j",
+          "durationSec": 210
+        },
+        {
+          "n": 68,
+          "title": "Sports Car",
+          "artist": "Tate McRae",
+          "spotifyUri": "spotify:track:2zOmS55knKWSgScYPTNmGQ",
+          "durationSec": 210
+        },
+        {
+          "n": 69,
+          "title": "Inner Smile",
+          "artist": "Texas",
+          "spotifyUri": "spotify:track:0yvDNlMoafoHNR9M5LIOGJ",
+          "durationSec": 210
+        },
+        {
+          "n": 70,
+          "title": "That's Not My Name",
+          "artist": "The Ting Tings",
+          "spotifyUri": "spotify:track:1i1OuCNhNf7JwrlWlFZFu1",
+          "durationSec": 210
+        },
+        {
+          "n": 71,
+          "title": "Blood In Your Eyes",
+          "artist": "Tove Lo",
+          "spotifyUri": "spotify:track:4h3tY2zV4easaHEAbHVmgj",
+          "durationSec": 210
+        },
+        {
+          "n": 72,
+          "title": "HEAT",
+          "artist": "Tove Lo, SG Lewis",
+          "spotifyUri": "spotify:track:3Du9k9oZz7DJCMZviju2lD",
+          "durationSec": 210
+        },
+        {
+          "n": 73,
+          "title": "Girls",
+          "artist": "TSHA, Rose Gray",
+          "spotifyUri": "spotify:track:69G7RuNzwx4xdaqxvXtbpb",
+          "durationSec": 210
+        },
+        {
+          "n": 74,
+          "title": "Lemon",
+          "artist": "U2",
+          "spotifyUri": "spotify:track:3GtaFJ4Zx7TEBU8yUXtdOx",
+          "durationSec": 210
+        },
+        {
+          "n": 75,
+          "title": "DJ Got Us Fallin' In Love",
+          "artist": "Usher, Pitbull",
+          "spotifyUri": "spotify:track:4356Typ82hUiFAynbLYbPn",
+          "durationSec": 210
+        },
+        {
+          "n": 76,
+          "title": "Wanderlust",
+          "artist": "The Weeknd",
+          "spotifyUri": "spotify:track:6V9TlCdwLeQes4FX5zxz3f",
+          "durationSec": 210
+        },
+        {
+          "n": 77,
+          "title": "Move Your Body",
+          "artist": "Xpansions",
+          "spotifyUri": "spotify:track:1VLEbclmTbYS9Rdp1b90Yf",
+          "durationSec": 210
+        },
+        {
+          "n": 78,
+          "title": "Lazy",
+          "artist": "X-Press 2, David Byrne",
+          "spotifyUri": "spotify:track:1aHHLS0UHnRHGVlEvZrWB9",
+          "durationSec": 210
+        },
+        {
+          "n": 79,
+          "title": "Fast Emotion",
+          "artist": "Zara Larsson",
+          "spotifyUri": "spotify:track:68GADd4qLCU16tgCn2W0F5",
+          "durationSec": 210
+        },
+        {
+          "n": 80,
+          "title": "Midnight Sun (Girls Trip)",
+          "artist": "Zara Larsson, PinkPantheress",
+          "spotifyUri": "spotify:track:2FHGYrQEmuWGX24QoQtQ13",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "kaleidoscope_fm",
+      "name": "Kaleidoscope FM",
+      "frequencyMhz": 102.3,
+      "frequency": "102.3 FM",
+      "genre": "Pop Internacional",
+      "playlistUrl": "https://open.spotify.com/playlist/7pYJFNzZztqnBCsUtyaCoX",
+      "accentPrimary": "#2DD4BF",
+      "accentSecondary": "#FF8A2B",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Say It Right",
+          "artist": "Alim Qasimov, Fargana Qasimova",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Ola Afta Pou Fovamai",
+          "artist": "Alkistis Protopsalti",
+          "spotifyUri": "spotify:track:5HgPPjy5Ox3oGObhmuRX2Q",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Tvoj Svijet",
+          "artist": "Brazil",
+          "spotifyUri": "spotify:track:2AC8keIs9BULEOw72pe1oD",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "T' Materiaal",
+          "artist": "Don Melody Club",
+          "spotifyUri": "spotify:track:0cTxoVGU0fA8nQrOWMjoXA",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Al Zman Saib",
+          "artist": "Fadoul",
+          "spotifyUri": "spotify:track:3NNbM0IgnkMIEiEQ2dNvU1",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Gan Ai Gan Zuo",
+          "artist": "George Lam",
+          "spotifyUri": "spotify:track:7IIPSGFMx23VEOljwlx91h",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Lola",
+          "artist": "Heinz Rudolf Kunze",
+          "spotifyUri": "spotify:track:1JSTS1eug8C7PDkjsKFR1W",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Kumbia Dark",
+          "artist": "Kumbia Queers",
+          "spotifyUri": "spotify:track:0Bgou6fXqT7G2lkAnTNjPc",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Geburt einer Nation",
+          "artist": "Laibach",
+          "spotifyUri": "spotify:track:4juiqgP5itU13oOrACPqAT",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Sinfonía Agridulce",
+          "artist": "Mexican Institute of Sound",
+          "spotifyUri": "spotify:track:6mrw0V6xVSKJQRG2TYBc5u",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Gloria",
+          "artist": "Mona Carita",
+          "spotifyUri": "spotify:track:68Brvp1Vm4TwEFfmXfWdWq",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Chia Tay Trong Mua",
+          "artist": "Phuong Thanh",
+          "spotifyUri": "spotify:track:7sGdUZDvqxKho3wgYTdLgB",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Rokkibaby",
+          "artist": "Rolf Bergström, Pyhimykset",
+          "spotifyUri": "spotify:track:4t3qzFdG2UlAk2kM7tjTxt",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Hai capito o no?",
+          "artist": "Ron",
+          "spotifyUri": "spotify:track:1xBMyLQh9cxjwRdwUqdLxC",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Danse ta vie",
+          "artist": "Sylvie Vartan",
+          "spotifyUri": "spotify:track:4BdWT6sNT0ounJpi8V48uy",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Nobel",
+          "artist": "Touré Kunda",
+          "spotifyUri": "spotify:track:1Mvio8ySoLlcorNWsBJ5SU",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Stupid Girl",
+          "artist": "Trevor M. Simpson, Hi Lo Singers",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Ies Manziel",
+          "artist": "Wim Damri",
+          "spotifyUri": "",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "honey_fm",
+      "name": "Honey FM",
+      "frequencyMhz": 103.1,
+      "frequency": "103.1 FM",
+      "genre": "R&B Anos 90 e Soul",
+      "playlistUrl": "https://open.spotify.com/playlist/4aXfh0osOiyHO9mYZDUEBQ",
+      "accentPrimary": "#F2B84B",
+      "accentSecondary": "#E05A47",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Dance With Me",
+          "artist": "112",
+          "spotifyUri": "spotify:track:6uRH1qMz30ZBwwUG0IYE5s",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Locked Up",
+          "artist": "Akon, Styles P",
+          "spotifyUri": "spotify:track:0YUrjFy4qFKOO5NhM9tYdV",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Sweet Love",
+          "artist": "Anita Baker",
+          "spotifyUri": "spotify:track:6Ycf7Ch2VlEKlORbz7yfpJ",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Solid",
+          "artist": "Ashford & Simpson",
+          "spotifyUri": "spotify:track:4sr4NdrPfds9Qfors9UkiO",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Whip Appeal",
+          "artist": "Babyface",
+          "spotifyUri": "spotify:track:3KwBXx4v79jKrITc0WBw6H",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Your Sweetness Is My Weakness",
+          "artist": "Barry White",
+          "spotifyUri": "spotify:track:5vzvMmlXXAyF4KGlwiKD0T",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "The Vampire That Ate Miami",
+          "artist": "Blowfly",
+          "spotifyUri": "spotify:track:4bJQ1EfIVSv4NexAdMzGk3",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Hit 'Em up Style (Oops!)",
+          "artist": "Blu Cantrell",
+          "spotifyUri": "spotify:track:4zYTZvtcww7OWKie7fxA9E",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Humpin' Around",
+          "artist": "Bobby Brown",
+          "spotifyUri": "spotify:track:36tOpYpo1omPwIab8ebEkW",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Baby",
+          "artist": "Brandy",
+          "spotifyUri": "spotify:track:17aVK3oQdgwVG2l0HpP67W",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "The Boy Is Mine",
+          "artist": "Brandy, Monica",
+          "spotifyUri": "spotify:track:6sHsXIJoEN5JpdkGMQDJxt",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Pullin' Me Back",
+          "artist": "Chingy, Tyrese",
+          "spotifyUri": "spotify:track:5hF2LnbkpnXCkksMSeWcxZ",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "I Adore Mi Amor",
+          "artist": "Color Me Badd",
+          "spotifyUri": "spotify:track:05R2lE5g9hnaSmxIrUl3C0",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Lady",
+          "artist": "D'Angelo",
+          "spotifyUri": "spotify:track:7AjfklMN4WpQYz5FkT4E66",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "After the Love Has Gone",
+          "artist": "Earth, Wind and Fire",
+          "spotifyUri": "spotify:track:3cfnGXJ9bmiWvFqEO6ff8B",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "I Need A Freak",
+          "artist": "Egyptian Lover",
+          "spotifyUri": "spotify:track:0RB8gv0oSZvJh6SKbfXCIL",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Love Like This",
+          "artist": "Faith Evans",
+          "spotifyUri": "spotify:track:7MQywXGHEev7JmwwIzMcao",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Shake You Down",
+          "artist": "Gregory Abbott",
+          "spotifyUri": "spotify:track:7wQ9alB79WZb0F5gFLbxSh",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Tell Me",
+          "artist": "Groove Theory",
+          "spotifyUri": "spotify:track:2lp8xjq0WTm3HZKHuDEweg",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Where The Party At ft. Nelly",
+          "artist": "Jagged Edge",
+          "spotifyUri": "spotify:track:5mNV8Mz59bzyuQ53gTw0c0",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Birthday Sex",
+          "artist": "Jeremih",
+          "spotifyUri": "spotify:track:16XNk3bVCSHXN1rlwbXtHb",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Feenin'",
+          "artist": "Jodeci",
+          "spotifyUri": "spotify:track:0IyGPlGWkWZubMgC3qdBWz",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Looking For A New Love",
+          "artist": "Jody Watley",
+          "spotifyUri": "spotify:track:64M7vSptOdMCuHwYzKuplj",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Ride Wit U",
+          "artist": "Joe, G-Unit",
+          "spotifyUri": "spotify:track:6EhWEvgOrOfqMcnuwIkbiL",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Twisted",
+          "artist": "Keith Sweat",
+          "spotifyUri": "spotify:track:69QIVIjPMnI1ABLBqh9P1b",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Intimate Connection",
+          "artist": "Kleeer",
+          "spotifyUri": "spotify:track:2F977UPPZeXQdDMJ7JXpIm",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Casanova",
+          "artist": "LeVert",
+          "spotifyUri": "spotify:track:1O7hDH3rrF8eyLxrpeoOfb",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "Come In Liquid City (Theme Song)",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "Finger Bang My Heart",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Girl In Gloriana",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 31,
+          "title": "Liquids Words of Wisdom",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 32,
+          "title": "Oochie Coochie Man",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 33,
+          "title": "Sex Specs",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 34,
+          "title": "Sexification",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 35,
+          "title": "Titties For Liquid",
+          "artist": "Liquid Wilson",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 36,
+          "title": "Slow Down",
+          "artist": "Loose Ends",
+          "spotifyUri": "spotify:track:0nTwHVx5Hs7gnZeZcZQTrb",
+          "durationSec": 210
+        },
+        {
+          "n": 37,
+          "title": "Vision of Love",
+          "artist": "Mariah Carey",
+          "spotifyUri": "spotify:track:0gLQ6jhJsyYfl7PrD1RZ7X",
+          "durationSec": 210
+        },
+        {
+          "n": 38,
+          "title": "Get Your Number",
+          "artist": "Mariah Carey, Jermaine Dupri",
+          "spotifyUri": "spotify:track:3vB07MjaK4RjpBMCdLAKa4",
+          "durationSec": 210
+        },
+        {
+          "n": 39,
+          "title": "My Life",
+          "artist": "Mary J. Blige",
+          "spotifyUri": "spotify:track:7ytES33eLYS9WaZLKqWfYM",
+          "durationSec": 210
+        },
+        {
+          "n": 40,
+          "title": "Slow Jam",
+          "artist": "Midnight Star",
+          "spotifyUri": "spotify:track:10gNMe0FRDenibQpdcq9lD",
+          "durationSec": 210
+        },
+        {
+          "n": 41,
+          "title": "Get It On Tonite",
+          "artist": "Montell Jordan",
+          "spotifyUri": "spotify:track:3ii5VBrIXJXKEVkjx1IAdP",
+          "durationSec": 210
+        },
+        {
+          "n": 42,
+          "title": "Too Close",
+          "artist": "Next",
+          "spotifyUri": "spotify:track:5IFCyWplye09HytIP80RCF",
+          "durationSec": 210
+        },
+        {
+          "n": 43,
+          "title": "Handcuffs",
+          "artist": "Parliament",
+          "spotifyUri": "spotify:track:4oLj9KbKkLEqemCVvSwVBU",
+          "durationSec": 210
+        },
+        {
+          "n": 44,
+          "title": "Here We Go Again!",
+          "artist": "Portrait",
+          "spotifyUri": "spotify:track:6BDzQttUdcszjA8Fxqo1zQ",
+          "durationSec": 210
+        },
+        {
+          "n": 45,
+          "title": "On the Hotline",
+          "artist": "Pretty Ricky",
+          "spotifyUri": "spotify:track:3bsoEOP4NHEoeVbAAYdbaU",
+          "durationSec": 210
+        },
+        {
+          "n": 46,
+          "title": "She Blew My Mind (69 Times)",
+          "artist": "Rick James",
+          "spotifyUri": "spotify:track:1jr8tKfpxyzeT5n9KgTalS",
+          "durationSec": 210
+        },
+        {
+          "n": 47,
+          "title": "Love Don't Live Here Anymore",
+          "artist": "Rose Royce",
+          "spotifyUri": "spotify:track:3pVsGhUEBZKFtn0n8zjS0H",
+          "durationSec": 210
+        },
+        {
+          "n": 48,
+          "title": "Freak Me",
+          "artist": "Silk",
+          "spotifyUri": "spotify:track:5CdJveJgiGXoGwDFqF6afp",
+          "durationSec": 210
+        },
+        {
+          "n": 49,
+          "title": "Optimistic",
+          "artist": "Sounds of Blackness",
+          "spotifyUri": "spotify:track:7Mb7jOst43wPQELas93ARE",
+          "durationSec": 210
+        },
+        {
+          "n": 50,
+          "title": "Creep",
+          "artist": "TLC",
+          "spotifyUri": "spotify:track:1aWV3uY3SIEZVbmv45oFWS",
+          "durationSec": 210
+        },
+        {
+          "n": 51,
+          "title": "What About Your Friends",
+          "artist": "TLC",
+          "spotifyUri": "spotify:track:63PIgPkDf3rswlU4ZWCYAM",
+          "durationSec": 210
+        },
+        {
+          "n": 52,
+          "title": "You're Makin' Me High",
+          "artist": "Toni Braxton",
+          "spotifyUri": "spotify:track:5bJ796cOnGBzSN5bm4mwMj",
+          "durationSec": 210
+        },
+        {
+          "n": 53,
+          "title": "Hit The Freeway",
+          "artist": "Toni Braxton, Loon",
+          "spotifyUri": "spotify:track:183rFHy125HinXrxjTMx0b",
+          "durationSec": 210
+        },
+        {
+          "n": 54,
+          "title": "Feels Good",
+          "artist": "Tony! Toni! Toné!",
+          "spotifyUri": "spotify:track:4cRR2gUTOerkUOW5iZpm91",
+          "durationSec": 210
+        },
+        {
+          "n": 55,
+          "title": "Can't You See",
+          "artist": "Total, The Notorious B.I.G.",
+          "spotifyUri": "spotify:track:0coGyBNQcxxqkOOT2UhT4v",
+          "durationSec": 210
+        },
+        {
+          "n": 56,
+          "title": "I'm N Luv (Wit a Stripper)",
+          "artist": "T-Pain, Mike Jones",
+          "spotifyUri": "spotify:track:2QurCbkPO14pjrikPNja0h",
+          "durationSec": 210
+        },
+        {
+          "n": 57,
+          "title": "Buy U a Drank (Shawty Snappin')",
+          "artist": "T-Pain, Yung Joc",
+          "spotifyUri": "spotify:track:1tkMs9wDPknQ3ZHcKDw1ES",
+          "durationSec": 210
+        },
+        {
+          "n": 58,
+          "title": "Bad Girl",
+          "artist": "Usher",
+          "spotifyUri": "spotify:track:5rPzPAaOUceS8HiAculegz",
+          "durationSec": 210
+        },
+        {
+          "n": 59,
+          "title": "No Letting Go",
+          "artist": "Wayne Wonder",
+          "spotifyUri": "spotify:track:5dWfl2PBpKHpBVdz95wxK1",
+          "durationSec": 210
+        },
+        {
+          "n": 60,
+          "title": "Hey Mr. D.J.",
+          "artist": "Zhané",
+          "spotifyUri": "spotify:track:6eB35pgMXdfhz5Z0WjwF1O",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "the_vault",
+      "name": "The Vault Radio",
+      "frequencyMhz": 104.3,
+      "frequency": "104.3 FM",
+      "genre": "House Underground",
+      "playlistUrl": "https://open.spotify.com/playlist/25Y5XpcVkjCd8hWAWiJpCX",
+      "accentPrimary": "#F97316",
+      "accentSecondary": "#38E8C6",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "My Computer",
+          "artist": "Adana Twins ft. Glowal",
+          "spotifyUri": "spotify:track:1gOXDP9vNetHU8O9wUxVEN",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Rej",
+          "artist": "Âme",
+          "spotifyUri": "spotify:track:5l3TZLe5uEk7vdXbHghZZW",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Chimicalissimo",
+          "artist": "Argoman",
+          "spotifyUri": "spotify:track:2PKJec553XBhzz1NIDnqeE",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Return To Bhibo",
+          "artist": "Barry Can't Swim",
+          "spotifyUri": "spotify:track:0b04O4aNqXhiUtHJcb6bcm",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Nothing But You (DJ Tennis Remix)",
+          "artist": "Bob Moses",
+          "spotifyUri": "spotify:track:7uRc23eQJhaS4pw0Z1RHIH",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Brighter Days (Marco Lys Remix)",
+          "artist": "Cajmere ft. Dajae",
+          "spotifyUri": "spotify:track:7IJP1vVnqU5mV2hYUbZrlX",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Ye Ye",
+          "artist": "Daphni",
+          "spotifyUri": "spotify:track:5whO39doPytu3IJQlKUI5o",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "XTC",
+          "artist": "DJ Koze",
+          "spotifyUri": "spotify:track:0DG9ERJIKpFXk5n8uldiuM",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Damn",
+          "artist": "Dom Dolla & Solomun",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Baby (Tony Romera Remix)",
+          "artist": "Four Tet",
+          "spotifyUri": "spotify:track:1ArFwgEU2iQMq9dU43sGZ9",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Personal",
+          "artist": "Jaden Thompson & Rampa ft. Nafe Smallz",
+          "spotifyUri": "spotify:track:624l2EfYCGPJzV6Kn3oWKH",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Trippy Yeah",
+          "artist": "Jimi Jules & Black Coffee",
+          "spotifyUri": "spotify:track:1CM0kiqrtCSHClFjTccTOb",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "E Samba 2018",
+          "artist": "Junior Jack, Tube & Berger",
+          "spotifyUri": "spotify:track:0GpQoJUshMrKKMG4Mghbq2",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Don't Play Around",
+          "artist": "KETTAMA & CHRIS STASSY",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "West Coast (Solomun Remix)",
+          "artist": "Lana Del Rey",
+          "spotifyUri": "spotify:track:2yc61Nbwi0fHPscKqf5VZm",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Different Side",
+          "artist": "Michael Bibi & KinAhau ft. Audio Bullys",
+          "spotifyUri": "spotify:track:76Lq3l4TEzt2javAjXezAr",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Yumi",
+          "artist": "Notre Dame",
+          "spotifyUri": "spotify:track:3AYRPb2JAD4GZ6L6LeHoj5",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "PICK UP THE PHONE",
+          "artist": "PAWSA ft. Nate Dogg",
+          "spotifyUri": "spotify:track:6o0gJtOgimGamRBTS80H5g",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Armed",
+          "artist": "Pryda",
+          "spotifyUri": "spotify:track:2VWuNvlLjV0Qgm2aIrJidi",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "FTH (Pawsa Remix)",
+          "artist": "Real Dimez",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Bismuth",
+          "artist": "Renato Cohen",
+          "spotifyUri": "spotify:track:4bpNiVjfJUJGLrF2uJroJG",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Simulation (Mano Le Tough Remix)",
+          "artist": "Róisín Murphy",
+          "spotifyUri": "spotify:track:6k9PoPZWgfLhUwUDNoI9Ux",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "Simple Times",
+          "artist": "SG Lewis & DJ Seinfeld",
+          "spotifyUri": "spotify:track:29ePEJHqeyGamy2UqDIHtY",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Lost Without You",
+          "artist": "SKREAM & FLETCH",
+          "spotifyUri": "spotify:track:1vEJxn8P40cRIcQKjDbjLG",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "sniper_la_perle",
+      "name": "The Sniper of La Perle",
+      "frequencyMhz": 105.1,
+      "frequency": "105.1 FM",
+      "genre": "Kompa e Caribe",
+      "playlistUrl": "https://open.spotify.com/playlist/6hbtP9ARMgOf7ZAxUlFV1r",
+      "accentPrimary": "#0EA5E9",
+      "accentSecondary": "#DC2626",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Kanpe devan'm",
+          "artist": "5Lan featuring TonyMix",
+          "spotifyUri": "spotify:track:11jMdaue478Y2NwvTiWZgC",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Chokola",
+          "artist": "Alan Cavé",
+          "spotifyUri": "spotify:track:7IIsViFUZYneEz5md6Azse",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Ou Paka Gangster",
+          "artist": "Barikad Crew",
+          "spotifyUri": "spotify:track:4tmDzJIHYQj37Hyvv9HEce",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Fresh From Head To Toe",
+          "artist": "Billy Blue",
+          "spotifyUri": "spotify:track:5a2Oo3qyvBKGl6KJH4cqOa",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Imma Zoe",
+          "artist": "Black Dada",
+          "spotifyUri": "spotify:track:6gqXxQfVJrFP6VSbjREzi0",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Are You Ready",
+          "artist": "Carimi",
+          "spotifyUri": "spotify:track:4OJNvXRv6RMXiwn1AGiyhB",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Ou Pa Ka Fè Sa",
+          "artist": "DJ Platinum D",
+          "spotifyUri": "spotify:track:7G2qKaH22VmmsNDQ7Ifruy",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "La Familia",
+          "artist": "Djakout",
+          "spotifyUri": "spotify:track:69p4ns3IPFjYEJ15MpwZYf",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Flanm",
+          "artist": "Emeline Michel",
+          "spotifyUri": "spotify:track:7sJYquSlj8cSMqFtk3A8FJ",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Haiti",
+          "artist": "John Wicks ft. Kodak Black",
+          "spotifyUri": "spotify:track:6HBUTdsF7yOUhhcvsruivq",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Koul Non",
+          "artist": "King Posse",
+          "spotifyUri": "spotify:track:5ygnRX6cC2SswrGC70lId4",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "300 Blackout",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:3y3NwQPQAjKCunRz2eKggA",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Haitian Scarface",
+          "artist": "Kodak Black",
+          "spotifyUri": "spotify:track:6HW0HSK7j7FHeFlxqNdKR4",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Tèt Kale Bobis",
+          "artist": "Kodak Black & Michaël Brun",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Jessica",
+          "artist": "Michaël Brun w/ J Balvin, SAINt JHN, Charly Black & J Perry",
+          "spotifyUri": "spotify:track:4e6a6yMJvPZItd0l4KTs1p",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "6:45",
+          "artist": "Naïka",
+          "spotifyUri": "spotify:track:6LH1KKXEw1K8UEKMK75qyz",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Magic Gouyad #6",
+          "artist": "R Dydy",
+          "spotifyUri": "spotify:track:3hf1hsNVQoOV674dVguPYz",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Tranble",
+          "artist": "Roody Roodboy",
+          "spotifyUri": "spotify:track:21YUQ95ER7LZy7KttsWfFy",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Ville",
+          "artist": "Top Adlerman",
+          "spotifyUri": "spotify:track:0rGfBQIW7ts5CwWOj9wRrr",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Tu Me Touches",
+          "artist": "T-Vice",
+          "spotifyUri": "spotify:track:0euIJRoKMImtjRB11pyXp6",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Guantanamera",
+          "artist": "Wyclef Jean ft. Ms. Lauryn Hill, Celia Cruz & Jeni Fujita",
+          "spotifyUri": "spotify:track:6g5ov3aSDUvvDkQKIcmZQI",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Child Support",
+          "artist": "Zenglen",
+          "spotifyUri": "spotify:track:1i4AdS3vkcL1qfWP51RHFu",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "cocoteo_fm",
+      "name": "Cocoteo FM",
+      "frequencyMhz": 105.9,
+      "frequency": "105.9 FM",
+      "genre": "Reggaeton e Urbano Latino",
+      "playlistUrl": "https://open.spotify.com/playlist/6eE9hFoTclbYvPVBHbejoc",
+      "accentPrimary": "#FF8A2B",
+      "accentSecondary": "#2DD4BF",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Amanece",
+          "artist": "Anuel AA, Haze",
+          "spotifyUri": "spotify:track:1LiN0Z98FkR1t0m8KmLcAH",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Sandunguea",
+          "artist": "Arca",
+          "spotifyUri": "spotify:track:1Q8z154tjq6WMJALCOM7gE",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Si Es Trucho Es Trucho (Remix)",
+          "artist": "Axel Rulay ft. Farruko & El Alfa",
+          "spotifyUri": "spotify:track:79TmKWcU3YfyqkmE34pCRr",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "EoO",
+          "artist": "Bad Bunny",
+          "spotifyUri": "spotify:track:6J5kc12BW5HuP3d7C3vvx8",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Otra Noche en Miami",
+          "artist": "Bad Bunny",
+          "spotifyUri": "spotify:track:4vCAzANUWDE24URV6wQ4ra",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "Malvada",
+          "artist": "Bb Trickz",
+          "spotifyUri": "spotify:track:5OrDDAGeGbUl6DBvdKMNYH",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Dumbai",
+          "artist": "CA7RIEL & Paco Amoroso",
+          "spotifyUri": "spotify:track:0W8v6pvZhuMZJFWihE0usa",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Suave Mix (Blass Remix)",
+          "artist": "Calle 13",
+          "spotifyUri": "spotify:track:2I8R6q0jiDVPslenoohZL2",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Se Me Nota (Agarrame) (Prod by B-One)",
+          "artist": "Chimbala, Omega",
+          "spotifyUri": "spotify:track:17skcqaIwMeidP4Q70Weiu",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Intocable",
+          "artist": "Don Omar",
+          "spotifyUri": "spotify:track:5IRgWZTInHCWD4o6jlSJ5r",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "La Mamá de la Mamá",
+          "artist": "El Alfa, CJ, Chael Produciendo, El Cherry Scom",
+          "spotifyUri": "spotify:track:4zTSSrtsaVVjT3RZKQ1Gqn",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Nuestra Canción",
+          "artist": "Elvis Crespo",
+          "spotifyUri": "spotify:track:16LDbpqgCtvEZDQ5wfOWrj",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Pepas",
+          "artist": "Farruko",
+          "spotifyUri": "spotify:track:5fwSHlTEWpluwOM0Sxnh5k",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "CHORRITO PA LAS ANIMAS",
+          "artist": "FEID",
+          "spotifyUri": "spotify:track:0CYTGMBYkwUxrj1MWDLrC5",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Suzuki",
+          "artist": "Fuerza Regida",
+          "spotifyUri": "spotify:track:6VDw2mGBIa4csypjOhS6JT",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "X",
+          "artist": "Jhayco",
+          "spotifyUri": "spotify:track:2jxAeWwgNBd4XgYPn1POoX",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Besito",
+          "artist": "Judeline",
+          "spotifyUri": "spotify:track:389oMzXEijK20cCw6pFfYl",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Largate",
+          "artist": "Kali Uchis & Helado Negro",
+          "spotifyUri": "spotify:track:3g9MD1bGGHDCCB1CbWBhTM",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "EL MAKINON",
+          "artist": "KAROL G, Mariah Angeliq",
+          "spotifyUri": "spotify:track:2FSGUA0gFgGeQdprjtGM2M",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Hecho para ti",
+          "artist": "Latin Mafia & Omar Apollo",
+          "spotifyUri": "spotify:track:712KzUVmtBeFXgJhbMJY5o",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "La Pari",
+          "artist": "MJ Nebreda",
+          "spotifyUri": "spotify:track:4A4vjcBuUJ66aWbVc7R9aH",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Girl",
+          "artist": "Myke Towers",
+          "spotifyUri": "spotify:track:43NqTeL8pgBxKHPMiJKUP5",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "mariposas en el estómago",
+          "artist": "RaiNao & El Laberinto del Coco",
+          "spotifyUri": "spotify:track:5tn1VPSdS9fHnvX58JjBIT",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Macacoa 2000",
+          "artist": "Rauw Alejandro",
+          "spotifyUri": "spotify:track:7GtO6G2Iue3yfIYhx36JZn",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Canalla",
+          "artist": "Romeo Santos, El Chaval de la Bachata",
+          "spotifyUri": "spotify:track:4XEXrp37kZXpQTB2r5vWbS",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "CANDY",
+          "artist": "ROSALÍA",
+          "spotifyUri": "spotify:track:70AYiGbc4mWZGEqiipBBDb",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "Sin Dormir",
+          "artist": "Slow Jamz",
+          "spotifyUri": "spotify:track:3CdiWgmJII70UJDMAOgcyz",
+          "durationSec": 210
+        },
+        {
+          "n": 28,
+          "title": "MOJABI GHOST",
+          "artist": "Tainy, Bad Bunny",
+          "spotifyUri": "spotify:track:46YjJXVXWHlQ21odKktg5e",
+          "durationSec": 210
+        },
+        {
+          "n": 29,
+          "title": "CELOS",
+          "artist": "Tokischa, Bulin 47",
+          "spotifyUri": "spotify:track:2QcaHpuw9wNCku4Wi5tVTb",
+          "durationSec": 210
+        },
+        {
+          "n": 30,
+          "title": "Ni le cabe",
+          "artist": "Young Miko",
+          "spotifyUri": "spotify:track:6BMO15AObPwSeUzxtF2fep",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "the_chamber",
+      "name": "The Chamber 106.6",
+      "frequencyMhz": 106.6,
+      "frequency": "106.6 FM",
+      "genre": "Metal e Thrash",
+      "playlistUrl": "https://open.spotify.com/playlist/7wC4IEYj0jU4gfbcAuewaN",
+      "accentPrimary": "#DC2626",
+      "accentSecondary": "#9CA3AF",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "I Am the Law",
+          "artist": "Anthrax",
+          "spotifyUri": "spotify:track:5DlKTTcN9LNisy6x4QuWzs",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "I",
+          "artist": "Black Sabbath",
+          "spotifyUri": "spotify:track:3OuUBpO1YAUmRESoJuq3a6",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "We Rock",
+          "artist": "Dio",
+          "spotifyUri": "spotify:track:6qxi41lmbH35MT29bqlL4k",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Bonded by Blood",
+          "artist": "Exodus",
+          "spotifyUri": "spotify:track:2riiohLaKgMFlu4RQT1MPV",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Hammerhead",
+          "artist": "Flotsam & Jetsam",
+          "spotifyUri": "spotify:track:0FCvb6CiwfxdRqZOtgj5yt",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "The Trooper",
+          "artist": "Iron Maiden",
+          "spotifyUri": "spotify:track:4OROzZUy6gOWN4UGQVaZMF",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "Freewheel Burning",
+          "artist": "Judas Priest",
+          "spotifyUri": "spotify:track:6aQBzaeOIajIPGAMzqa23J",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Blood and Thunder",
+          "artist": "Mastodon",
+          "spotifyUri": "spotify:track:3jagGO7eHHuaD53ibehkux",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "Symphony of Destruction",
+          "artist": "Megadeth",
+          "spotifyUri": "spotify:track:51TG9W3y9qyO8BY5RXKgnZ",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Master of Puppets",
+          "artist": "Metallica",
+          "spotifyUri": "spotify:track:2MuWTIM3b0YEAskbeeFE1i",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Seek & Destroy",
+          "artist": "Metallica",
+          "spotifyUri": "spotify:track:28WmNsclKsrVmdv3tDmoYU",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Rotten to the Core",
+          "artist": "Overkill",
+          "spotifyUri": "spotify:track:1Q9PriUQSxUiFJi6htXBBK",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "I'm Broken",
+          "artist": "Pantera",
+          "spotifyUri": "spotify:track:2M5WTwqnkyz7bW6P1CiD6q",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "Mutual Death Warrant",
+          "artist": "Power Trip",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Territory",
+          "artist": "Sepultura",
+          "spotifyUri": "spotify:track:0QRxtcxL31dRAeiUUuENPu",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "Payback",
+          "artist": "Slayer",
+          "spotifyUri": "spotify:track:7sDioHUVas4IbmHiFAskl8",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Raining Blood",
+          "artist": "Slayer",
+          "spotifyUri": "spotify:track:4fiOTntQKr24p07FvQDHZE",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "Sugar",
+          "artist": "System Of A Down",
+          "spotifyUri": "spotify:track:1Ym3JWJG8HFJU2NbXavZ6a",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Over the Wall",
+          "artist": "Testament",
+          "spotifyUri": "spotify:track:5xXeIlEiWIA8xnPa8BkJyj",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "Sober",
+          "artist": "TOOL",
+          "spotifyUri": "spotify:track:6DyywdbmTzlmXBzG9ym7Rt",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Countess Bathory",
+          "artist": "Venom",
+          "spotifyUri": "spotify:track:0H6XaZ747WgL5PNXnIE9ql",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "Panorama",
+          "artist": "Voivod",
+          "spotifyUri": "spotify:track:6N9OcHN6c6LPQfjlt3PJ1C",
+          "durationSec": 210
+        }
+      ]
+    },
+    {
+      "id": "circoloco",
+      "name": "CircoLoco Records Radio",
+      "frequencyMhz": 107.7,
+      "frequency": "107.7 FM",
+      "genre": "House e Club",
+      "playlistUrl": "https://open.spotify.com/playlist/7gyq2wn9TyJ7yxg8nZdWY6",
+      "accentPrimary": "#FF4B3E",
+      "accentSecondary": "#EAE4D7",
+      "tracks": [
+        {
+          "n": 1,
+          "title": "Home Now",
+          "artist": "Aline Umber & Krol ft. Tillmann Ostendarp",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 2,
+          "title": "Coming Back To Life",
+          "artist": "Aline Umber, Maxime dB ft. André Baum",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 3,
+          "title": "Silver Lines",
+          "artist": "ANOTR ft. Emily Warren",
+          "spotifyUri": "spotify:track:7pJYaiuMMGAwhj54H0M295",
+          "durationSec": 210
+        },
+        {
+          "n": 4,
+          "title": "Bickering (Max Dean Remix)",
+          "artist": "Black Lounge",
+          "spotifyUri": "spotify:track:5tLjOIJk5t4y9gezuBdqKB",
+          "durationSec": 210
+        },
+        {
+          "n": 5,
+          "title": "Last Night",
+          "artist": "Carlita & Bakar",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 6,
+          "title": "I FEEL LOVE",
+          "artist": "Chloé Caillet & MYD",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 7,
+          "title": "We On This Ride",
+          "artist": "CHRIS STASSY",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 8,
+          "title": "Never Look Back",
+          "artist": "DJ Tennis ft. Tomike",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 9,
+          "title": "CLOWN",
+          "artist": "The Ghostbusters",
+          "spotifyUri": "spotify:track:3O1sMHcNVoAn3vIZIIYU6L",
+          "durationSec": 210
+        },
+        {
+          "n": 10,
+          "title": "Positive",
+          "artist": "Jamback",
+          "spotifyUri": "spotify:track:0cZN3g7rtfNE6vsmX0k8OF",
+          "durationSec": 210
+        },
+        {
+          "n": 11,
+          "title": "Don't Break My Heart",
+          "artist": "Jimi Jules",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 12,
+          "title": "Turbo Rosso",
+          "artist": "Jimi Jules",
+          "spotifyUri": "spotify:track:1SxhMuT0ZquIphMXJ8yFAz",
+          "durationSec": 210
+        },
+        {
+          "n": 13,
+          "title": "Addicted",
+          "artist": "Larry Latenight",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 14,
+          "title": "ROCKMI",
+          "artist": "Map.ache",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 15,
+          "title": "Rhythm of the Night",
+          "artist": "Michael Bibi",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 16,
+          "title": "MYSTERY OF RAW",
+          "artist": "Michael Bibi & KETTAMA",
+          "spotifyUri": "spotify:track:2v4NP088R6LUgFBDF9JqBg",
+          "durationSec": 210
+        },
+        {
+          "n": 17,
+          "title": "Let It Go",
+          "artist": "Mind Against",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 18,
+          "title": "COLLECT THE COMMAS",
+          "artist": "PAWSA",
+          "spotifyUri": "spotify:track:5e3NwBC0E6xjX9c1Uc8RHy",
+          "durationSec": 210
+        },
+        {
+          "n": 19,
+          "title": "Body Rock FM",
+          "artist": "PAWSA & Fast Eddie",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 20,
+          "title": "CeeSeeMee",
+          "artist": "Pional",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 21,
+          "title": "Baby",
+          "artist": "Prospa & Murda Beatz",
+          "spotifyUri": "spotify:track:5q6QXK4K3DvIlwGEtElny3",
+          "durationSec": 210
+        },
+        {
+          "n": 22,
+          "title": "This Rhythm",
+          "artist": "Prospa ft. RAHH",
+          "spotifyUri": "spotify:track:4NtQwxR7o3ixPVKLyOTS66",
+          "durationSec": 210
+        },
+        {
+          "n": 23,
+          "title": "The Church (DJ Lag & Palms Trax Remix)",
+          "artist": "Rampa",
+          "spotifyUri": "spotify:track:6qtYg4sxsAXV4qcET5udIS",
+          "durationSec": 210
+        },
+        {
+          "n": 24,
+          "title": "Deep n Sexy",
+          "artist": "Rossi. & Demi",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 25,
+          "title": "Bootlicker",
+          "artist": "Seth Troxler",
+          "spotifyUri": "",
+          "durationSec": 210
+        },
+        {
+          "n": 26,
+          "title": "Floral",
+          "artist": "Skream",
+          "spotifyUri": "spotify:track:2Dxb8R2sgIGFdVwH1xEQkr",
+          "durationSec": 210
+        },
+        {
+          "n": 27,
+          "title": "The Attention Deficit Track",
+          "artist": "Skream & Jackmaster",
+          "spotifyUri": "spotify:track:6lMyilWDPQ9SYz0lGZiXK1",
+          "durationSec": 210
+        }
+      ]
+    }
+  ]
+}
