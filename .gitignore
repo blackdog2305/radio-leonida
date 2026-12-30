@@ -1,0 +1,23 @@
+# Gradle / Build
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+
+# Segredos, ambiente e assinaturas (nunca subir)
+local.properties
+keystore.properties
+*.keystore
+*.jks
+.env
+.env.*
+
+# IDE / SO
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+*.pyc
