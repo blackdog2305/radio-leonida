@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Car stereo dial bezel -->
+    <path
+        android:fillColor="#0B0E12"
+        android:strokeColor="#F2B84B"
+        android:strokeWidth="2.8"
+        android:pathData="M24,34h60v40h-60z" />
+    <!-- Scale ticks -->
+    <path
+        android:strokeColor="#EAE4D7"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M31,45v9 M39,49v5 M47,45v9 M55,49v5 M63,45v9 M71,49v5 M79,45v9" />
+    <!-- Coral FM needle -->
+    <path
+        android:strokeColor="#FF4B3E"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M59,36v36" />
+    <!-- Lower power bar -->
+    <path
+        android:fillColor="#38E8C6"
+        android:pathData="M31,64h18v3h-18z" />
+    <path
+        android:fillColor="#FFB347"
+        android:pathData="M67,64h10v3h-10z" />
+</vector>
