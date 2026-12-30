@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#131519" />
+  <title>Rádio Leonida — Som Automotivo FM &amp; App Android</title>
+  <meta name="description" content="Rádio Leonida: app Android com visual de som automotivo anos 80, 22 estações originais em SVG, dial FM analógico e áudio via Spotify Web API PKCE." />
+  <link rel="icon" type="image/svg+xml" href="./assets/logos/flash_fm.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-sunset bg-1" aria-hidden="true"></div>
+  <div class="bg-scrim" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="power-led" id="headerLed"></span>
+        <div>
+          <h1>RÁDIO LEONIDA</h1>
+          <p>FM ESTÉREO · 22 ESTAÇÕES · 841 MÚSICAS</p>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="key-btn" href="https://github.com/blackdog2305/radio-leonida" target="_blank" rel="noopener noreferrer">CÓDIGO</a>
+        <a class="key-btn key-accent" href="https://github.com/blackdog2305/radio-leonida/releases/latest" target="_blank" rel="noopener noreferrer">BAIXAR APK</a>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <!-- Car Stereo Head Unit Interactive Preview -->
+      <section class="headunit" aria-label="Prévia interativa do som automotivo">
+        <div class="screw tl"></div>
+        <div class="screw tr"></div>
+        <div class="screw bl"></div>
+        <div class="screw br"></div>
+
+        <div class="headunit-bar">
+          <span class="unit-model">RL-86 · MIAMI SPEC</span>
+          <span class="unit-band">88.1 – 107.7 MHz</span>
+        </div>
+
+        <div class="visor" id="visor">
+          <button type="button" class="logo-slot" id="logoPowerBtn" title="Toque para ligar ou desligar">
+            <img id="stationLogo" src="./assets/logos/flash_fm.svg" alt="Logo da estação" draggable="false" />
+          </button>
+
+          <div class="vfd-readout">
+            <div class="vfd-top">
+              <span id="statusLine" class="status-line">DESLIGADO</span>
+              <span class="stereo-tag" id="stereoTag">MHz</span>
+            </div>
+            <div class="freq-row">
+              <span id="freqNum" class="freq-num">101.5</span>
+              <span id="stationName" class="station-name">FLASH FM</span>
+            </div>
+            <div class="track-block">
+              <div id="trackTitle" class="track-title">Carregando catálogo...</div>
+              <div id="trackArtist" class="track-artist">Deslize no visor ou use ANT/PROX</div>
+              <div class="segments" id="segments"></div>
+              <div class="times">
+                <span id="timeNow">0:00</span>
+                <span id="timeDur">3:30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dial-box" aria-label="Escala FM analógica">
+          <div class="dial-labels">
+            <span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>
+          </div>
+          <div class="dial-rail" id="dialRail">
+            <div class="dial-ticks" id="dialTicks"></div>
+            <div class="dial-dots" id="dialDots"></div>
+            <div class="dial-needle" id="dialNeedle"></div>
+          </div>
+        </div>
+
+        <div class="console">
+          <div class="knob-area">
+            <div class="knob" id="volumeKnob" role="slider" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78" tabindex="0">
+              <div class="knob-ticks"></div>
+              <div class="knob-cap" id="knobCap">
+                <span class="knob-notch"></span>
+              </div>
+            </div>
+            <div class="knob-readout">
+              <span>VOL</span>
+              <strong id="volValue">78%</strong>
+            </div>
+          </div>
+
+          <div class="keys">
+            <button type="button" class="key-btn" id="btnPrev">ANT</button>
+            <button type="button" class="key-btn" id="btnNext">PROX</button>
+            <button type="button" class="key-btn" id="btnSkip">PULAR</button>
+            <a class="key-btn" id="btnPlaylist" href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">PLAYLIST</a>
+            <a class="key-btn" id="btnYtSearch" href="https://music.youtube.com" target="_blank" rel="noopener noreferrer">YT MUSIC</a>
+            <button type="button" class="key-btn key-accent" id="btnPower">
+              <span class="key-led" id="powerKeyLed"></span>
+              <span id="powerKeyText">LIGAR</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="deck-hint">Arraste o visor para trocar de estação · toque no logo para ligar/desligar com chiado FM</p>
+      </section>
+
+      <!-- Side Info / Client ID Guide -->
+      <aside class="side-panel">
+        <div class="photo-card">
+          <img src="./assets/bg-miami-2.webp" alt="Clima Miami noturno" />
+          <div class="photo-overlay">
+            <span class="mono-tag">APK ANDROID v1.0.0</span>
+            <h2>Som automotivo direto no bolso</h2>
+            <p>Áudio pela Spotify Web API (PKCE, conta Premium) com redirecionamento <code>radioleonida://callback</code>. YouTube Music entra como atalho rápido de busca.</p>
+            <a class="key-btn key-accent full" href="https://github.com/blackdog2305/radio-leonida/releases/latest" target="_blank" rel="noopener noreferrer">BAIXAR RELEASE NO GITHUB</a>
+          </div>
+        </div>
+
+        <div class="spec-box">
+          <h3>CONFIGURAR CLIENT ID (SPOTIFY)</h3>
+          <ol>
+            <li>Crie um app em <code>developer.spotify.com/dashboard</code>.</li>
+            <li>Adicione o Redirect URI: <code>radioleonida://callback</code>.</li>
+            <li>Copie o Client ID e cole em <strong>Ajustes</strong> dentro do app Android.</li>
+          </ol>
+        </div>
+      </aside>
+    </main>
+
+    <!-- 22 Original SVG Stations Wall -->
+    <section class="stations-section">
+      <div class="section-head">
+        <h2>22 ESTAÇÕES ORIGINAIS</h2>
+        <span>88.1 – 107.7 MHz · SVGs próprios em código</span>
+      </div>
+      <div class="stations-grid" id="stationsGrid"></div>
+    </section>
+
+    <footer class="foot">
+      <span>Rádio Leonida · Catálogo base do gist público (grupo In-Game Extras ignorado)</span>
+      <a href="https://github.com/blackdog2305/radio-leonida" target="_blank" rel="noopener noreferrer">github.com/blackdog2305/radio-leonida</a>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
