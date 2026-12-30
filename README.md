@@ -1,8 +1,8 @@
 # Rádio Leonida
 
-App Android e site com visual de **som automotivo dos anos 80** inspirado nas rádios de Miami e Leonida. São **22 estações** (`88.1` a `107.7 MHz`, grupo *In-Game Extras* ignorado) e **841 músicas** com logos **100% originais em SVG**.
+App Android com visual de **som automotivo dos anos 80** inspirado nas rádios de Miami e Leonida. São **22 estações** (`88.1` a `107.7 MHz`, grupo *In-Game Extras* ignorado) e **841 músicas** com logos **100% originais em SVG**. O player web continua no [leonida-radio-vi](https://blackdog2305.github.io/leonida-radio-vi/).
 
-- **Site no ar:** https://blackdog2305.github.io/radio-leonida/
+- **Site de música no ar:** https://blackdog2305.github.io/leonida-radio-vi/ (`radio-leonida/` redireciona direto para lá)
 - **Baixar APK Android:** https://github.com/blackdog2305/radio-leonida/releases/latest
 
 ## Prévia
@@ -42,7 +42,7 @@ Cada logo foi desenhada com silhueta, cores e tipografia própria (convertida pa
 **Testado de verdade**
 - Testes unitários Gradle (`testDebugUnitTest`): PKCE S256 (vetor RFC 7636), relógio de rádio com música aleatória já começada, integridade das 22 estações e 841 faixas (sem *In-Game Extras*), mapeamento de erros do Spotify e métricas de layout de `320×568dp` até `840×1200dp`.
 - Build release compilado e assinado (`apksigner verify`: esquemas v2 e v3 válidos, `radio-leonida-v1.0.0.apk`, 7,4 MB).
-- Prévia web testada com Playwright em `320×568`, `390×844` e `1440×900` (22/22 SVGs carregados, sem overflow horizontal, zero 404).
+- O GitHub Pages de `radio-leonida/` redireciona direto para [leonida-radio-vi](https://blackdog2305.github.io/leonida-radio-vi/).
 
 **Não testado**
 - Reprodução de áudio real em aparelho Android físico com conta Spotify Premium autenticada (o ambiente não possui emulador nem credenciais Spotify).
